@@ -1,829 +1,4470 @@
 {
-  "company_name": "Gold Road International p.l.c.",
-  "ticker": "GOLDR.OL",
-  "current_price": 6.38,
-  "sector": "Basic Materials",
-  "industry": "Gold",
-  "employees": 0,
-  "headquarters": "Valletta, Malta",
-  "description": "Gold Road International p.l.c. focuses on identifying and developing gold assets in the Oatman Mining District. Its principal asset is the Gold Road Mine located in the Oatman Mining District in Arizona. The company was incorporated in 2025 and is based in Valletta, Malta.",
-  "price_52w_high": 10.21,
-  "price_52w_low": 6.0,
-  "performance_5y": -34.9,
-  "performance_2y": -34.9,
-  "performance_1y": -34.9,
-  "volatility": 45.32,
-  "market_cap": 365730848.0,
-  "market_cap_formatted": "365.7 mill NOK",
-  "enterprise_value": 362606976.0,
-  "enterprise_value_formatted": "362.6 mill NOK",
-  "trailing_pe": null,
-  "forward_pe": 1.7785935,
-  "peg_ratio": null,
-  "price_to_book": 3.9601626,
-  "price_to_sales": 2.9292872661404967,
-  "ev_revenue": 28.531,
-  "ev_ebitda": -55.582,
-  "total_revenue": 124853186.03862,
-  "revenue_formatted": "124.9 mill NOK",
-  "revenue_latest": 124853186.03862,
-  "ebitda": -64087906.70627999,
-  "ebitda_formatted": "-64.1 mill NOK",
-  "ebitda_latest": -64087906.70627999,
-  "ebitda_source": "info_dict",
-  "ebitda_period": "TTM_estimated",
-  "ebitda_timestamp": null,
-  "financial_currency_detected": "USD",
-  "currency_conversion_applied": true,
-  "net_income": -10864496.0,
-  "net_income_formatted": "-10.9 mill NOK",
-  "total_cash": 3123872.0,
-  "total_debt": null,
-  "ev_ebitda_formatted": "−",
-  "price_to_sales_formatted": "2.93",
-  "trailing_pe_formatted": "−",
-  "forward_pe_formatted": "1.78",
-  "peg_ratio_formatted": "−",
-  "price_to_book_formatted": "3.96",
-  "ev_revenue_formatted": "28.53",
-  "target_mean": 13.723695,
-  "target_high": 13.723695,
-  "target_low": 13.723695,
+  "company_name": "Norwegian Air Shuttle ASA",
+  "ticker": "NAS.OL",
+  "current_price": 13.09,
+  "sector": "Industrials",
+  "industry": "Airlines",
+  "employees": 6352,
+  "headquarters": "Fornebu, Norway",
+  "description": "Norwegian Air Shuttle ASA, together with its subsidiaries, provides air travel services in Norway and internationally. It is also involved in aircraft financing, leasing, and ownership, as well as cargo and other activities. The company was founded in 1993 and is headquartered in Fornebu, Norway.",
+  "price_52w_high": 18.07,
+  "price_52w_low": 10.76,
+  "performance_5y": 37.64,
+  "performance_2y": 19.33,
+  "performance_1y": -24.51,
+  "volatility": 52.02,
+  "market_cap": 13793320960.0,
+  "market_cap_formatted": "13.8 mrd NOK",
+  "enterprise_value": 20017043456.0,
+  "enterprise_value_formatted": "20.0 mrd NOK",
+  "trailing_pe": 15.22093,
+  "forward_pe": 9.186996,
+  "peg_ratio": 0.13,
+  "price_to_book": 1.496,
+  "price_to_sales": 0.35757150900842516,
+  "ev_revenue": 0.519,
+  "ev_ebitda": 2.72118589668298,
+  "total_revenue": 38575000000.0,
+  "revenue_formatted": "38.6 mrd NOK",
+  "revenue_latest": 12739000000.0,
+  "ebitda": 7356000000.0,
+  "ebitda_formatted": "7.4 mrd NOK",
+  "ebitda_latest": 4198000000.0,
+  "ebitda_source": "quarterly_ttm.EBITDA",
+  "ebitda_period": "TTM_ending_2026-Q%q",
+  "ebitda_timestamp": "2026-09-30",
+  "financial_currency_detected": "NOK",
+  "currency_conversion_applied": false,
+  "net_income": 906000000.0,
+  "net_income_formatted": "906.0 mill NOK",
+  "total_cash": 11258999808.0,
+  "total_debt": 17319999488.0,
+  "ev_ebitda_formatted": "2.72",
+  "price_to_sales_formatted": "0.36",
+  "trailing_pe_formatted": "15.22",
+  "forward_pe_formatted": "9.19",
+  "peg_ratio_formatted": "0.13",
+  "price_to_book_formatted": "1.50",
+  "ev_revenue_formatted": "0.52",
+  "target_mean": 14.25,
+  "target_high": 17.5,
+  "target_low": 11.0,
   "target_mean_formatted": "14 NOK",
-  "target_range_formatted": "14 - 14 NOK",
-  "data_quality_score": 0.8,
-  "data_quality_issues": [
-    "Using yfinance EV/EBITDA (our calculation failed)",
-    "Using yfinance EV/EBITDA (our calculation failed)",
-    "Using info dict EBITDA (TTM status uncertain)",
-    "Converted ebitda_ttm from USD to NOK",
-    "Converted ebitda_latest from USD to NOK",
-    "Converted total_revenue_ttm from USD to NOK",
-    "Converted total_revenue_latest from USD to NOK"
-  ],
+  "target_range_formatted": "11 - 18 NOK",
+  "data_quality_score": 1.0,
+  "data_quality_issues": [],
   "chart_data": [
     {
-      "date": "2026-07-01",
-      "price": 9.8,
+      "date": "2021-12-01",
+      "price": 9.51,
+      "high": 9.61,
+      "low": 8.91,
+      "volume": 7624493
+    },
+    {
+      "date": "2021-12-03",
+      "price": 9.41,
+      "high": 9.67,
+      "low": 9.28,
+      "volume": 4961723
+    },
+    {
+      "date": "2021-12-07",
+      "price": 10.2,
+      "high": 10.25,
+      "low": 9.67,
+      "volume": 7279233
+    },
+    {
+      "date": "2021-12-09",
+      "price": 9.93,
+      "high": 10.2,
+      "low": 9.79,
+      "volume": 3283471
+    },
+    {
+      "date": "2021-12-13",
+      "price": 9.66,
+      "high": 10.1,
+      "low": 9.48,
+      "volume": 5336150
+    },
+    {
+      "date": "2021-12-15",
+      "price": 9.13,
+      "high": 9.25,
+      "low": 8.98,
+      "volume": 4428631
+    },
+    {
+      "date": "2021-12-17",
+      "price": 9.1,
+      "high": 9.25,
+      "low": 9.08,
+      "volume": 5264019
+    },
+    {
+      "date": "2021-12-21",
+      "price": 9.55,
+      "high": 9.62,
+      "low": 9.27,
+      "volume": 5620347
+    },
+    {
+      "date": "2021-12-23",
+      "price": 10.4,
+      "high": 10.53,
+      "low": 9.99,
+      "volume": 5751217
+    },
+    {
+      "date": "2021-12-28",
+      "price": 10.52,
+      "high": 10.76,
+      "low": 10.47,
+      "volume": 3699610
+    },
+    {
+      "date": "2021-12-30",
+      "price": 10.75,
+      "high": 10.79,
+      "low": 10.29,
+      "volume": 3614913
+    },
+    {
+      "date": "2022-01-04",
+      "price": 11.59,
+      "high": 11.85,
+      "low": 10.9,
+      "volume": 16096380
+    },
+    {
+      "date": "2022-01-06",
+      "price": 11.8,
+      "high": 12.09,
+      "low": 11.25,
+      "volume": 9984039
+    },
+    {
+      "date": "2022-01-10",
+      "price": 11.74,
+      "high": 12.39,
+      "low": 11.69,
+      "volume": 7275243
+    },
+    {
+      "date": "2022-01-12",
+      "price": 11.75,
+      "high": 12.05,
+      "low": 11.75,
+      "volume": 3147885
+    },
+    {
+      "date": "2022-01-14",
+      "price": 12.0,
+      "high": 12.26,
+      "low": 11.89,
+      "volume": 4379509
+    },
+    {
+      "date": "2022-01-18",
+      "price": 11.66,
+      "high": 11.76,
+      "low": 11.11,
+      "volume": 5107991
+    },
+    {
+      "date": "2022-01-20",
+      "price": 11.92,
+      "high": 11.96,
+      "low": 11.45,
+      "volume": 3722170
+    },
+    {
+      "date": "2022-01-24",
+      "price": 10.8,
+      "high": 11.54,
+      "low": 10.71,
+      "volume": 7147801
+    },
+    {
+      "date": "2022-01-26",
+      "price": 12.0,
+      "high": 12.18,
+      "low": 11.07,
+      "volume": 11380641
+    },
+    {
+      "date": "2022-01-28",
+      "price": 11.81,
+      "high": 12.5,
+      "low": 11.76,
+      "volume": 8506544
+    },
+    {
+      "date": "2022-02-01",
+      "price": 12.48,
+      "high": 12.5,
+      "low": 12.18,
+      "volume": 6966039
+    },
+    {
+      "date": "2022-02-03",
+      "price": 12.97,
+      "high": 13.49,
+      "low": 12.9,
+      "volume": 7729203
+    },
+    {
+      "date": "2022-02-07",
+      "price": 12.97,
+      "high": 13.2,
+      "low": 12.66,
+      "volume": 4508337
+    },
+    {
+      "date": "2022-02-09",
+      "price": 13.1,
+      "high": 13.41,
+      "low": 13.08,
+      "volume": 5142704
+    },
+    {
+      "date": "2022-02-11",
+      "price": 12.86,
+      "high": 13.07,
+      "low": 12.77,
+      "volume": 3503186
+    },
+    {
+      "date": "2022-02-15",
+      "price": 12.43,
+      "high": 12.68,
+      "low": 12.1,
+      "volume": 7324641
+    },
+    {
+      "date": "2022-02-17",
+      "price": 11.78,
+      "high": 12.7,
+      "low": 11.67,
+      "volume": 10207440
+    },
+    {
+      "date": "2022-02-21",
+      "price": 11.64,
+      "high": 12.16,
+      "low": 11.5,
+      "volume": 7638797
+    },
+    {
+      "date": "2022-02-23",
+      "price": 11.04,
+      "high": 11.99,
+      "low": 10.92,
+      "volume": 7644336
+    },
+    {
+      "date": "2022-02-25",
+      "price": 11.26,
+      "high": 11.3,
+      "low": 10.73,
+      "volume": 7159760
+    },
+    {
+      "date": "2022-03-01",
+      "price": 10.02,
+      "high": 11.03,
+      "low": 10.02,
+      "volume": 12941531
+    },
+    {
+      "date": "2022-03-03",
+      "price": 10.04,
+      "high": 10.4,
+      "low": 9.97,
+      "volume": 4884683
+    },
+    {
+      "date": "2022-03-07",
+      "price": 9.2,
+      "high": 9.51,
+      "low": 8.66,
+      "volume": 11737596
+    },
+    {
+      "date": "2022-03-09",
+      "price": 10.17,
+      "high": 10.34,
+      "low": 9.25,
+      "volume": 8492162
+    },
+    {
+      "date": "2022-03-11",
+      "price": 10.31,
+      "high": 10.54,
+      "low": 9.92,
+      "volume": 7456104
+    },
+    {
+      "date": "2022-03-15",
+      "price": 10.21,
+      "high": 10.23,
+      "low": 9.92,
+      "volume": 4114952
+    },
+    {
+      "date": "2022-03-17",
+      "price": 10.35,
+      "high": 11.0,
+      "low": 10.24,
+      "volume": 6392641
+    },
+    {
+      "date": "2022-03-21",
+      "price": 10.27,
+      "high": 11.03,
+      "low": 10.25,
+      "volume": 6866944
+    },
+    {
+      "date": "2022-03-23",
+      "price": 10.19,
+      "high": 10.45,
+      "low": 10.13,
+      "volume": 3895938
+    },
+    {
+      "date": "2022-03-25",
+      "price": 10.29,
+      "high": 10.4,
+      "low": 10.05,
+      "volume": 4449262
+    },
+    {
+      "date": "2022-03-29",
+      "price": 11.17,
+      "high": 11.28,
+      "low": 10.35,
+      "volume": 11506278
+    },
+    {
+      "date": "2022-03-31",
+      "price": 10.75,
+      "high": 11.12,
+      "low": 10.67,
+      "volume": 4793647
+    },
+    {
+      "date": "2022-04-04",
+      "price": 10.65,
+      "high": 10.86,
+      "low": 10.54,
+      "volume": 3670170
+    },
+    {
+      "date": "2022-04-06",
+      "price": 10.43,
+      "high": 11.46,
+      "low": 10.27,
+      "volume": 9749334
+    },
+    {
+      "date": "2022-04-08",
+      "price": 11.3,
+      "high": 11.4,
+      "low": 10.81,
+      "volume": 7273613
+    },
+    {
+      "date": "2022-04-12",
+      "price": 11.54,
+      "high": 11.73,
+      "low": 11.25,
+      "volume": 4857930
+    },
+    {
+      "date": "2022-04-19",
+      "price": 11.6,
+      "high": 11.66,
+      "low": 11.3,
+      "volume": 6040138
+    },
+    {
+      "date": "2022-04-21",
+      "price": 12.35,
+      "high": 12.45,
+      "low": 11.76,
+      "volume": 7732662
+    },
+    {
+      "date": "2022-04-25",
+      "price": 12.14,
+      "high": 12.58,
+      "low": 12.07,
+      "volume": 5639465
+    },
+    {
+      "date": "2022-04-27",
+      "price": 12.26,
+      "high": 12.68,
+      "low": 12.26,
+      "volume": 6712820
+    },
+    {
+      "date": "2022-04-29",
+      "price": 13.2,
+      "high": 13.7,
+      "low": 12.94,
+      "volume": 8141217
+    },
+    {
+      "date": "2022-05-03",
+      "price": 12.73,
+      "high": 13.05,
+      "low": 12.62,
+      "volume": 3214448
+    },
+    {
+      "date": "2022-05-05",
+      "price": 11.7,
+      "high": 12.7,
+      "low": 11.7,
+      "volume": 7869862
+    },
+    {
+      "date": "2022-05-09",
+      "price": 11.11,
+      "high": 11.34,
+      "low": 10.9,
+      "volume": 4154686
+    },
+    {
+      "date": "2022-05-11",
+      "price": 11.18,
+      "high": 11.27,
+      "low": 10.85,
+      "volume": 5381571
+    },
+    {
+      "date": "2022-05-13",
+      "price": 10.88,
+      "high": 10.93,
+      "low": 10.16,
+      "volume": 13238219
+    },
+    {
+      "date": "2022-05-18",
+      "price": 10.29,
+      "high": 10.72,
+      "low": 10.2,
+      "volume": 8925731
+    },
+    {
+      "date": "2022-05-20",
+      "price": 10.1,
+      "high": 10.36,
+      "low": 10.07,
+      "volume": 4950755
+    },
+    {
+      "date": "2022-05-24",
+      "price": 9.78,
+      "high": 10.03,
+      "low": 9.73,
+      "volume": 6801831
+    },
+    {
+      "date": "2022-05-27",
+      "price": 10.37,
+      "high": 10.45,
+      "low": 10.1,
+      "volume": 6747764
+    },
+    {
+      "date": "2022-05-31",
+      "price": 11.38,
+      "high": 11.58,
+      "low": 11.01,
+      "volume": 12990569
+    },
+    {
+      "date": "2022-06-02",
+      "price": 11.3,
+      "high": 11.45,
+      "low": 11.15,
+      "volume": 4760157
+    },
+    {
+      "date": "2022-06-07",
+      "price": 10.85,
+      "high": 11.22,
+      "low": 10.56,
+      "volume": 7134957
+    },
+    {
+      "date": "2022-06-09",
+      "price": 10.25,
+      "high": 10.58,
+      "low": 10.07,
+      "volume": 5549860
+    },
+    {
+      "date": "2022-06-13",
+      "price": 9.45,
+      "high": 9.99,
+      "low": 9.41,
+      "volume": 7788182
+    },
+    {
+      "date": "2022-06-15",
+      "price": 9.41,
+      "high": 9.5,
+      "low": 8.97,
+      "volume": 9381338
+    },
+    {
+      "date": "2022-06-17",
+      "price": 9.2,
+      "high": 9.32,
+      "low": 8.85,
+      "volume": 5370666
+    },
+    {
+      "date": "2022-06-21",
+      "price": 9.12,
+      "high": 9.72,
+      "low": 9.09,
+      "volume": 5211407
+    },
+    {
+      "date": "2022-06-23",
+      "price": 8.97,
+      "high": 9.35,
+      "low": 8.84,
+      "volume": 5919844
+    },
+    {
+      "date": "2022-06-27",
+      "price": 8.81,
+      "high": 9.08,
+      "low": 8.52,
+      "volume": 5548106
+    },
+    {
+      "date": "2022-06-29",
+      "price": 8.48,
+      "high": 9.06,
+      "low": 8.4,
+      "volume": 6925188
+    },
+    {
+      "date": "2022-07-01",
+      "price": 8.55,
+      "high": 8.71,
+      "low": 8.2,
+      "volume": 4649545
+    },
+    {
+      "date": "2022-07-05",
+      "price": 9.0,
+      "high": 9.62,
+      "low": 8.78,
+      "volume": 10519255
+    },
+    {
+      "date": "2022-07-07",
+      "price": 9.06,
+      "high": 9.15,
+      "low": 8.93,
+      "volume": 3577234
+    },
+    {
+      "date": "2022-07-11",
+      "price": 9.03,
+      "high": 9.26,
+      "low": 8.96,
+      "volume": 3958076
+    },
+    {
+      "date": "2022-07-13",
+      "price": 9.03,
+      "high": 9.38,
+      "low": 9.02,
+      "volume": 4903328
+    },
+    {
+      "date": "2022-07-15",
+      "price": 9.13,
+      "high": 9.29,
+      "low": 8.91,
+      "volume": 3786989
+    },
+    {
+      "date": "2022-07-19",
+      "price": 9.29,
+      "high": 9.55,
+      "low": 9.15,
+      "volume": 3798714
+    },
+    {
+      "date": "2022-07-21",
+      "price": 9.0,
+      "high": 9.25,
+      "low": 8.97,
+      "volume": 3861307
+    },
+    {
+      "date": "2022-07-25",
+      "price": 9.35,
+      "high": 9.41,
+      "low": 9.04,
+      "volume": 3260422
+    },
+    {
+      "date": "2022-07-27",
+      "price": 9.24,
+      "high": 9.35,
+      "low": 9.04,
+      "volume": 3300472
+    },
+    {
+      "date": "2022-07-29",
+      "price": 9.37,
+      "high": 9.53,
+      "low": 9.22,
+      "volume": 6506646
+    },
+    {
+      "date": "2022-08-02",
+      "price": 9.73,
+      "high": 10.05,
+      "low": 9.72,
+      "volume": 5504808
+    },
+    {
+      "date": "2022-08-04",
+      "price": 10.17,
+      "high": 10.7,
+      "low": 10.17,
+      "volume": 12506599
+    },
+    {
+      "date": "2022-08-08",
+      "price": 9.86,
+      "high": 9.96,
+      "low": 9.69,
+      "volume": 3278200
+    },
+    {
+      "date": "2022-08-10",
+      "price": 9.64,
+      "high": 9.71,
+      "low": 9.57,
+      "volume": 2439349
+    },
+    {
+      "date": "2022-08-12",
+      "price": 9.72,
+      "high": 9.88,
+      "low": 9.68,
+      "volume": 2354511
+    },
+    {
+      "date": "2022-08-16",
+      "price": 10.05,
+      "high": 10.35,
+      "low": 9.72,
+      "volume": 6438495
+    },
+    {
+      "date": "2022-08-18",
+      "price": 9.65,
+      "high": 9.8,
+      "low": 9.53,
+      "volume": 3711964
+    },
+    {
+      "date": "2022-08-22",
+      "price": 9.03,
+      "high": 9.41,
+      "low": 8.98,
+      "volume": 6252232
+    },
+    {
+      "date": "2022-08-24",
+      "price": 9.73,
+      "high": 9.77,
+      "low": 9.24,
+      "volume": 5447911
+    },
+    {
+      "date": "2022-08-26",
+      "price": 8.74,
+      "high": 9.06,
+      "low": 8.61,
+      "volume": 8918108
+    },
+    {
+      "date": "2022-08-30",
+      "price": 8.52,
+      "high": 8.67,
+      "low": 8.32,
+      "volume": 3836411
+    },
+    {
+      "date": "2022-09-01",
+      "price": 7.95,
+      "high": 8.25,
+      "low": 7.59,
+      "volume": 17107151
+    },
+    {
+      "date": "2022-09-05",
+      "price": 7.55,
+      "high": 7.94,
+      "low": 7.47,
+      "volume": 6824599
+    },
+    {
+      "date": "2022-09-07",
+      "price": 7.31,
+      "high": 7.33,
+      "low": 7.02,
+      "volume": 7186160
+    },
+    {
+      "date": "2022-09-09",
+      "price": 7.44,
+      "high": 7.44,
+      "low": 7.27,
+      "volume": 3313066
+    },
+    {
+      "date": "2022-09-13",
+      "price": 7.61,
+      "high": 7.78,
+      "low": 7.46,
+      "volume": 5305665
+    },
+    {
+      "date": "2022-09-15",
+      "price": 7.68,
+      "high": 7.72,
+      "low": 7.43,
+      "volume": 3739127
+    },
+    {
+      "date": "2022-09-19",
+      "price": 7.57,
+      "high": 7.62,
+      "low": 7.28,
+      "volume": 4213635
+    },
+    {
+      "date": "2022-09-21",
+      "price": 7.18,
+      "high": 7.58,
+      "low": 7.18,
+      "volume": 4493944
+    },
+    {
+      "date": "2022-09-23",
+      "price": 6.67,
+      "high": 7.0,
+      "low": 6.62,
+      "volume": 5021289
+    },
+    {
+      "date": "2022-09-27",
+      "price": 6.76,
+      "high": 6.91,
+      "low": 6.64,
+      "volume": 3776304
+    },
+    {
+      "date": "2022-09-29",
+      "price": 7.06,
+      "high": 7.6,
+      "low": 7.02,
+      "volume": 11273488
+    },
+    {
+      "date": "2022-10-03",
+      "price": 6.8,
+      "high": 7.26,
+      "low": 6.7,
+      "volume": 6926259
+    },
+    {
+      "date": "2022-10-05",
+      "price": 7.1,
+      "high": 7.15,
+      "low": 6.9,
+      "volume": 5877247
+    },
+    {
+      "date": "2022-10-07",
+      "price": 6.97,
+      "high": 7.34,
+      "low": 6.94,
+      "volume": 8022136
+    },
+    {
+      "date": "2022-10-11",
+      "price": 6.9,
+      "high": 7.02,
+      "low": 6.72,
+      "volume": 3209391
+    },
+    {
+      "date": "2022-10-13",
+      "price": 6.87,
+      "high": 6.95,
+      "low": 6.52,
+      "volume": 4730462
+    },
+    {
+      "date": "2022-10-17",
+      "price": 7.11,
+      "high": 7.18,
+      "low": 6.8,
+      "volume": 6168820
+    },
+    {
+      "date": "2022-10-19",
+      "price": 7.33,
+      "high": 7.41,
+      "low": 7.26,
+      "volume": 2782120
+    },
+    {
+      "date": "2022-10-21",
+      "price": 7.25,
+      "high": 7.28,
+      "low": 7.06,
+      "volume": 2346668
+    },
+    {
+      "date": "2022-10-25",
+      "price": 7.41,
+      "high": 7.52,
+      "low": 7.1,
+      "volume": 18317672
+    },
+    {
+      "date": "2022-10-27",
+      "price": 8.4,
+      "high": 8.57,
+      "low": 8.12,
+      "volume": 10727848
+    },
+    {
+      "date": "2022-10-31",
+      "price": 8.32,
+      "high": 8.52,
+      "low": 8.27,
+      "volume": 4631148
+    },
+    {
+      "date": "2022-11-02",
+      "price": 8.29,
+      "high": 8.56,
+      "low": 8.16,
+      "volume": 4010522
+    },
+    {
+      "date": "2022-11-04",
+      "price": 8.4,
+      "high": 8.57,
+      "low": 8.34,
+      "volume": 5041908
+    },
+    {
+      "date": "2022-11-08",
+      "price": 8.85,
+      "high": 8.89,
+      "low": 8.53,
+      "volume": 3948622
+    },
+    {
+      "date": "2022-11-10",
+      "price": 8.78,
+      "high": 8.83,
+      "low": 8.5,
+      "volume": 3596900
+    },
+    {
+      "date": "2022-11-14",
+      "price": 8.83,
+      "high": 9.02,
+      "low": 8.78,
+      "volume": 2323181
+    },
+    {
+      "date": "2022-11-16",
+      "price": 8.33,
+      "high": 8.89,
+      "low": 8.33,
+      "volume": 3459628
+    },
+    {
+      "date": "2022-11-18",
+      "price": 8.6,
+      "high": 8.62,
+      "low": 8.35,
+      "volume": 2602125
+    },
+    {
+      "date": "2022-11-22",
+      "price": 8.3,
+      "high": 8.5,
+      "low": 8.3,
+      "volume": 1689865
+    },
+    {
+      "date": "2022-11-24",
+      "price": 8.74,
+      "high": 8.74,
+      "low": 8.5,
+      "volume": 2646838
+    },
+    {
+      "date": "2022-11-28",
+      "price": 8.74,
+      "high": 9.0,
+      "low": 8.59,
+      "volume": 1430766
+    },
+    {
+      "date": "2022-11-30",
+      "price": 8.81,
+      "high": 9.01,
+      "low": 8.7,
+      "volume": 3000195
+    },
+    {
+      "date": "2022-12-02",
+      "price": 8.85,
+      "high": 8.88,
+      "low": 8.63,
+      "volume": 2254040
+    },
+    {
+      "date": "2022-12-06",
+      "price": 8.93,
+      "high": 9.17,
+      "low": 8.86,
+      "volume": 3878102
+    },
+    {
+      "date": "2022-12-08",
+      "price": 8.78,
+      "high": 8.88,
+      "low": 8.71,
+      "volume": 1521181
+    },
+    {
+      "date": "2022-12-12",
+      "price": 8.47,
+      "high": 8.72,
+      "low": 8.47,
+      "volume": 1843768
+    },
+    {
+      "date": "2022-12-14",
+      "price": 8.44,
+      "high": 8.6,
+      "low": 8.31,
+      "volume": 3401785
+    },
+    {
+      "date": "2022-12-16",
+      "price": 8.31,
+      "high": 8.41,
+      "low": 8.16,
+      "volume": 2305121
+    },
+    {
+      "date": "2022-12-20",
+      "price": 8.29,
+      "high": 8.31,
+      "low": 8.01,
+      "volume": 2436417
+    },
+    {
+      "date": "2022-12-22",
+      "price": 8.2,
+      "high": 8.43,
+      "low": 8.15,
+      "volume": 1747830
+    },
+    {
+      "date": "2022-12-27",
+      "price": 7.79,
+      "high": 8.15,
+      "low": 7.76,
+      "volume": 2684713
+    },
+    {
+      "date": "2022-12-29",
+      "price": 7.47,
+      "high": 7.51,
+      "low": 7.21,
+      "volume": 5434392
+    },
+    {
+      "date": "2023-01-02",
+      "price": 7.72,
+      "high": 7.75,
+      "low": 7.37,
+      "volume": 3401086
+    },
+    {
+      "date": "2023-01-04",
+      "price": 7.69,
+      "high": 7.89,
+      "low": 7.5,
+      "volume": 3473731
+    },
+    {
+      "date": "2023-01-06",
+      "price": 7.85,
+      "high": 7.96,
+      "low": 7.63,
+      "volume": 2635699
+    },
+    {
+      "date": "2023-01-10",
+      "price": 7.99,
+      "high": 7.99,
+      "low": 7.82,
+      "volume": 1561751
+    },
+    {
+      "date": "2023-01-12",
+      "price": 7.77,
+      "high": 8.12,
+      "low": 7.42,
+      "volume": 12589469
+    },
+    {
+      "date": "2023-01-16",
+      "price": 7.97,
+      "high": 8.08,
+      "low": 7.95,
+      "volume": 1129050
+    },
+    {
+      "date": "2023-01-18",
+      "price": 8.15,
+      "high": 8.21,
+      "low": 7.84,
+      "volume": 3162891
+    },
+    {
+      "date": "2023-01-20",
+      "price": 8.28,
+      "high": 8.37,
+      "low": 8.15,
+      "volume": 2842078
+    },
+    {
+      "date": "2023-01-24",
+      "price": 8.62,
+      "high": 8.63,
+      "low": 8.47,
+      "volume": 2420750
+    },
+    {
+      "date": "2023-01-26",
+      "price": 9.13,
+      "high": 9.19,
+      "low": 8.83,
+      "volume": 3339224
+    },
+    {
+      "date": "2023-01-30",
+      "price": 9.19,
+      "high": 9.76,
+      "low": 9.16,
+      "volume": 8843940
+    },
+    {
+      "date": "2023-02-01",
+      "price": 10.03,
+      "high": 10.09,
+      "low": 9.75,
+      "volume": 14310330
+    },
+    {
+      "date": "2023-02-03",
+      "price": 10.61,
+      "high": 10.69,
+      "low": 10.3,
+      "volume": 9138411
+    },
+    {
+      "date": "2023-02-07",
+      "price": 10.75,
+      "high": 11.35,
+      "low": 10.73,
+      "volume": 9246758
+    },
+    {
+      "date": "2023-02-09",
+      "price": 10.52,
+      "high": 10.8,
+      "low": 10.46,
+      "volume": 7775853
+    },
+    {
+      "date": "2023-02-13",
+      "price": 10.12,
+      "high": 10.48,
+      "low": 9.95,
+      "volume": 5954043
+    },
+    {
+      "date": "2023-02-15",
+      "price": 10.43,
+      "high": 10.87,
+      "low": 10.43,
+      "volume": 8577011
+    },
+    {
+      "date": "2023-02-17",
+      "price": 11.6,
+      "high": 11.88,
+      "low": 11.3,
+      "volume": 14345999
+    },
+    {
+      "date": "2023-02-21",
+      "price": 11.4,
+      "high": 11.53,
+      "low": 11.35,
+      "volume": 3015158
+    },
+    {
+      "date": "2023-02-23",
+      "price": 11.23,
+      "high": 11.32,
+      "low": 11.01,
+      "volume": 4411088
+    },
+    {
+      "date": "2023-02-27",
+      "price": 11.36,
+      "high": 11.39,
+      "low": 11.09,
+      "volume": 4621266
+    },
+    {
+      "date": "2023-03-01",
+      "price": 11.35,
+      "high": 11.44,
+      "low": 11.23,
+      "volume": 2948543
+    },
+    {
+      "date": "2023-03-03",
+      "price": 11.29,
+      "high": 11.4,
+      "low": 11.15,
+      "volume": 3601843
+    },
+    {
+      "date": "2023-03-07",
+      "price": 11.61,
+      "high": 11.67,
+      "low": 11.44,
+      "volume": 4559283
+    },
+    {
+      "date": "2023-03-09",
+      "price": 11.85,
+      "high": 11.87,
+      "low": 11.76,
+      "volume": 3106218
+    },
+    {
+      "date": "2023-03-13",
+      "price": 10.8,
+      "high": 11.44,
+      "low": 10.7,
+      "volume": 6058485
+    },
+    {
+      "date": "2023-03-15",
+      "price": 10.64,
+      "high": 11.24,
+      "low": 10.52,
+      "volume": 4084038
+    },
+    {
+      "date": "2023-03-17",
+      "price": 10.18,
+      "high": 10.94,
+      "low": 10.06,
+      "volume": 8068903
+    },
+    {
+      "date": "2023-03-21",
+      "price": 10.72,
+      "high": 10.76,
+      "low": 10.45,
+      "volume": 3908581
+    },
+    {
+      "date": "2023-03-23",
+      "price": 10.52,
+      "high": 10.56,
+      "low": 10.3,
+      "volume": 1927318
+    },
+    {
+      "date": "2023-03-27",
+      "price": 10.36,
+      "high": 10.41,
+      "low": 9.96,
+      "volume": 3270475
+    },
+    {
+      "date": "2023-03-29",
+      "price": 10.12,
+      "high": 10.23,
+      "low": 10.04,
+      "volume": 2192339
+    },
+    {
+      "date": "2023-03-31",
+      "price": 10.73,
+      "high": 10.73,
+      "low": 10.52,
+      "volume": 1987825
+    },
+    {
+      "date": "2023-04-04",
+      "price": 10.31,
+      "high": 10.56,
+      "low": 10.31,
+      "volume": 1713386
+    },
+    {
+      "date": "2023-04-11",
+      "price": 10.48,
+      "high": 10.78,
+      "low": 10.27,
+      "volume": 3770290
+    },
+    {
+      "date": "2023-04-13",
+      "price": 9.86,
+      "high": 10.11,
+      "low": 9.75,
+      "volume": 6179475
+    },
+    {
+      "date": "2023-04-17",
+      "price": 10.3,
+      "high": 10.31,
+      "low": 9.95,
+      "volume": 2897876
+    },
+    {
+      "date": "2023-04-19",
+      "price": 10.17,
+      "high": 10.48,
+      "low": 10.06,
+      "volume": 2385803
+    },
+    {
+      "date": "2023-04-21",
+      "price": 10.01,
+      "high": 10.1,
+      "low": 9.9,
+      "volume": 2207643
+    },
+    {
+      "date": "2023-04-25",
+      "price": 10.07,
+      "high": 10.15,
+      "low": 10.01,
+      "volume": 2450027
+    },
+    {
+      "date": "2023-04-27",
+      "price": 10.01,
+      "high": 10.07,
+      "low": 9.8,
+      "volume": 2269264
+    },
+    {
+      "date": "2023-05-02",
+      "price": 10.52,
+      "high": 10.72,
+      "low": 10.35,
+      "volume": 4243741
+    },
+    {
+      "date": "2023-05-04",
+      "price": 10.2,
+      "high": 10.5,
+      "low": 10.2,
+      "volume": 2101394
+    },
+    {
+      "date": "2023-05-08",
+      "price": 10.9,
+      "high": 11.1,
+      "low": 10.77,
+      "volume": 2689547
+    },
+    {
+      "date": "2023-05-10",
+      "price": 11.02,
+      "high": 11.15,
+      "low": 10.83,
+      "volume": 4578008
+    },
+    {
+      "date": "2023-05-12",
+      "price": 10.61,
+      "high": 11.36,
+      "low": 10.43,
+      "volume": 14643710
+    },
+    {
+      "date": "2023-05-16",
+      "price": 12.07,
+      "high": 12.51,
+      "low": 11.87,
+      "volume": 11853489
+    },
+    {
+      "date": "2023-05-22",
+      "price": 12.7,
+      "high": 12.86,
+      "low": 12.25,
+      "volume": 10440289
+    },
+    {
+      "date": "2023-05-24",
+      "price": 12.68,
+      "high": 12.87,
+      "low": 12.5,
+      "volume": 5921479
+    },
+    {
+      "date": "2023-05-26",
+      "price": 12.9,
+      "high": 13.07,
+      "low": 12.76,
+      "volume": 4925271
+    },
+    {
+      "date": "2023-05-31",
+      "price": 12.94,
+      "high": 13.17,
+      "low": 12.8,
+      "volume": 10775022
+    },
+    {
+      "date": "2023-06-02",
+      "price": 12.96,
+      "high": 13.52,
+      "low": 12.94,
+      "volume": 4936709
+    },
+    {
+      "date": "2023-06-06",
+      "price": 12.47,
+      "high": 12.94,
+      "low": 12.43,
+      "volume": 5528485
+    },
+    {
+      "date": "2023-06-08",
+      "price": 12.02,
+      "high": 12.34,
+      "low": 11.51,
+      "volume": 4842547
+    },
+    {
+      "date": "2023-06-12",
+      "price": 12.55,
+      "high": 12.55,
+      "low": 12.06,
+      "volume": 4639158
+    },
+    {
+      "date": "2023-06-14",
+      "price": 12.52,
+      "high": 12.74,
+      "low": 12.52,
+      "volume": 2291940
+    },
+    {
+      "date": "2023-06-16",
+      "price": 12.1,
+      "high": 12.22,
+      "low": 12.02,
+      "volume": 2428232
+    },
+    {
+      "date": "2023-06-20",
+      "price": 11.59,
+      "high": 11.8,
+      "low": 11.52,
+      "volume": 2201224
+    },
+    {
+      "date": "2023-06-22",
+      "price": 11.26,
+      "high": 11.59,
+      "low": 11.18,
+      "volume": 5434158
+    },
+    {
+      "date": "2023-06-26",
+      "price": 11.12,
+      "high": 11.57,
+      "low": 10.91,
+      "volume": 4621216
+    },
+    {
+      "date": "2023-06-28",
+      "price": 10.59,
+      "high": 10.89,
+      "low": 10.55,
+      "volume": 5070588
+    },
+    {
+      "date": "2023-06-30",
+      "price": 10.3,
+      "high": 10.39,
+      "low": 10.23,
+      "volume": 5321626
+    },
+    {
+      "date": "2023-07-04",
+      "price": 10.47,
+      "high": 10.53,
+      "low": 10.3,
+      "volume": 3384530
+    },
+    {
+      "date": "2023-07-06",
+      "price": 10.34,
+      "high": 11.08,
+      "low": 10.32,
+      "volume": 16939865
+    },
+    {
+      "date": "2023-07-10",
+      "price": 10.41,
+      "high": 10.54,
+      "low": 10.34,
+      "volume": 3465186
+    },
+    {
+      "date": "2023-07-12",
+      "price": 10.31,
+      "high": 10.37,
+      "low": 10.08,
+      "volume": 2979067
+    },
+    {
+      "date": "2023-07-14",
+      "price": 10.31,
+      "high": 10.6,
+      "low": 10.26,
+      "volume": 3413457
+    },
+    {
+      "date": "2023-07-18",
+      "price": 10.24,
+      "high": 10.37,
+      "low": 10.21,
+      "volume": 2422105
+    },
+    {
+      "date": "2023-07-20",
+      "price": 10.2,
+      "high": 10.3,
+      "low": 10.19,
+      "volume": 1881443
+    },
+    {
+      "date": "2023-07-24",
+      "price": 10.23,
+      "high": 10.32,
+      "low": 10.16,
+      "volume": 2785531
+    },
+    {
+      "date": "2023-07-26",
+      "price": 10.15,
+      "high": 10.29,
+      "low": 10.03,
+      "volume": 3983441
+    },
+    {
+      "date": "2023-07-28",
+      "price": 10.06,
+      "high": 10.1,
+      "low": 9.86,
+      "volume": 6733889
+    },
+    {
+      "date": "2023-08-01",
+      "price": 10.15,
+      "high": 10.31,
+      "low": 10.06,
+      "volume": 6104779
+    },
+    {
+      "date": "2023-08-03",
+      "price": 10.06,
+      "high": 10.1,
+      "low": 9.89,
+      "volume": 5527696
+    },
+    {
+      "date": "2023-08-07",
+      "price": 10.14,
+      "high": 10.32,
+      "low": 10.13,
+      "volume": 5578453
+    },
+    {
+      "date": "2023-08-09",
+      "price": 10.01,
       "high": 10.21,
-      "low": 9.77,
-      "volume": 863814
+      "low": 9.92,
+      "volume": 10371368
+    },
+    {
+      "date": "2023-08-11",
+      "price": 10.07,
+      "high": 10.16,
+      "low": 9.95,
+      "volume": 7240356
+    },
+    {
+      "date": "2023-08-15",
+      "price": 9.79,
+      "high": 10.04,
+      "low": 9.76,
+      "volume": 7903705
+    },
+    {
+      "date": "2023-08-17",
+      "price": 9.78,
+      "high": 10.0,
+      "low": 9.55,
+      "volume": 11476780
+    },
+    {
+      "date": "2023-08-21",
+      "price": 10.1,
+      "high": 10.2,
+      "low": 9.76,
+      "volume": 11690446
+    },
+    {
+      "date": "2023-08-23",
+      "price": 10.23,
+      "high": 10.41,
+      "low": 10.15,
+      "volume": 8270159
+    },
+    {
+      "date": "2023-08-25",
+      "price": 9.15,
+      "high": 9.48,
+      "low": 9.12,
+      "volume": 21050854
+    },
+    {
+      "date": "2023-08-29",
+      "price": 9.03,
+      "high": 9.1,
+      "low": 8.86,
+      "volume": 10086595
+    },
+    {
+      "date": "2023-08-31",
+      "price": 9.03,
+      "high": 9.14,
+      "low": 8.98,
+      "volume": 6004215
+    },
+    {
+      "date": "2023-09-04",
+      "price": 9.57,
+      "high": 9.64,
+      "low": 9.18,
+      "volume": 7980819
+    },
+    {
+      "date": "2023-09-06",
+      "price": 9.27,
+      "high": 9.55,
+      "low": 9.27,
+      "volume": 9211383
+    },
+    {
+      "date": "2023-09-08",
+      "price": 9.1,
+      "high": 9.24,
+      "low": 9.01,
+      "volume": 7393291
+    },
+    {
+      "date": "2023-09-12",
+      "price": 9.27,
+      "high": 9.43,
+      "low": 9.14,
+      "volume": 5404561
+    },
+    {
+      "date": "2023-09-14",
+      "price": 8.91,
+      "high": 9.05,
+      "low": 8.86,
+      "volume": 10685019
+    },
+    {
+      "date": "2023-09-18",
+      "price": 8.82,
+      "high": 9.0,
+      "low": 8.79,
+      "volume": 6886538
+    },
+    {
+      "date": "2023-09-20",
+      "price": 9.02,
+      "high": 9.11,
+      "low": 8.81,
+      "volume": 6299756
+    },
+    {
+      "date": "2023-09-22",
+      "price": 8.85,
+      "high": 8.92,
+      "low": 8.77,
+      "volume": 3706008
+    },
+    {
+      "date": "2023-09-26",
+      "price": 8.44,
+      "high": 8.54,
+      "low": 8.37,
+      "volume": 5914501
+    },
+    {
+      "date": "2023-09-28",
+      "price": 8.49,
+      "high": 8.49,
+      "low": 8.23,
+      "volume": 8705821
+    },
+    {
+      "date": "2023-10-02",
+      "price": 8.48,
+      "high": 8.64,
+      "low": 8.46,
+      "volume": 5522429
+    },
+    {
+      "date": "2023-10-04",
+      "price": 8.31,
+      "high": 8.61,
+      "low": 8.04,
+      "volume": 12379020
+    },
+    {
+      "date": "2023-10-06",
+      "price": 8.76,
+      "high": 8.91,
+      "low": 8.62,
+      "volume": 8107342
+    },
+    {
+      "date": "2023-10-10",
+      "price": 8.6,
+      "high": 8.6,
+      "low": 8.3,
+      "volume": 5399217
+    },
+    {
+      "date": "2023-10-12",
+      "price": 8.76,
+      "high": 8.92,
+      "low": 8.66,
+      "volume": 8443798
+    },
+    {
+      "date": "2023-10-16",
+      "price": 8.65,
+      "high": 8.65,
+      "low": 8.32,
+      "volume": 6941449
+    },
+    {
+      "date": "2023-10-18",
+      "price": 8.18,
+      "high": 8.48,
+      "low": 8.15,
+      "volume": 7928381
+    },
+    {
+      "date": "2023-10-20",
+      "price": 7.92,
+      "high": 8.09,
+      "low": 7.84,
+      "volume": 9831443
+    },
+    {
+      "date": "2023-10-24",
+      "price": 8.17,
+      "high": 8.24,
+      "low": 7.86,
+      "volume": 7571555
+    },
+    {
+      "date": "2023-10-26",
+      "price": 7.91,
+      "high": 8.04,
+      "low": 7.8,
+      "volume": 4599419
+    },
+    {
+      "date": "2023-10-30",
+      "price": 8.03,
+      "high": 8.18,
+      "low": 7.88,
+      "volume": 12669024
+    },
+    {
+      "date": "2023-11-01",
+      "price": 8.15,
+      "high": 8.21,
+      "low": 7.9,
+      "volume": 24270366
+    },
+    {
+      "date": "2023-11-03",
+      "price": 9.57,
+      "high": 9.57,
+      "low": 9.1,
+      "volume": 27438358
+    },
+    {
+      "date": "2023-11-07",
+      "price": 9.41,
+      "high": 9.56,
+      "low": 9.21,
+      "volume": 12904516
+    },
+    {
+      "date": "2023-11-09",
+      "price": 9.84,
+      "high": 9.88,
+      "low": 9.55,
+      "volume": 16196838
+    },
+    {
+      "date": "2023-11-13",
+      "price": 9.46,
+      "high": 9.71,
+      "low": 9.43,
+      "volume": 7558789
+    },
+    {
+      "date": "2023-11-15",
+      "price": 9.78,
+      "high": 9.9,
+      "low": 9.51,
+      "volume": 12956961
+    },
+    {
+      "date": "2023-11-17",
+      "price": 9.96,
+      "high": 9.99,
+      "low": 9.45,
+      "volume": 14086528
+    },
+    {
+      "date": "2023-11-21",
+      "price": 9.88,
+      "high": 10.25,
+      "low": 9.83,
+      "volume": 8398789
+    },
+    {
+      "date": "2023-11-23",
+      "price": 10.0,
+      "high": 10.06,
+      "low": 9.87,
+      "volume": 5334514
+    },
+    {
+      "date": "2023-11-27",
+      "price": 9.61,
+      "high": 9.95,
+      "low": 9.61,
+      "volume": 4412993
+    },
+    {
+      "date": "2023-11-29",
+      "price": 9.97,
+      "high": 10.06,
+      "low": 9.71,
+      "volume": 7084951
+    },
+    {
+      "date": "2023-12-01",
+      "price": 10.34,
+      "high": 10.41,
+      "low": 10.06,
+      "volume": 13604499
+    },
+    {
+      "date": "2023-12-05",
+      "price": 10.28,
+      "high": 10.31,
+      "low": 10.07,
+      "volume": 5087457
+    },
+    {
+      "date": "2023-12-07",
+      "price": 10.74,
+      "high": 10.74,
+      "low": 10.39,
+      "volume": 6360185
+    },
+    {
+      "date": "2023-12-11",
+      "price": 10.8,
+      "high": 11.1,
+      "low": 10.75,
+      "volume": 7985416
+    },
+    {
+      "date": "2023-12-13",
+      "price": 10.89,
+      "high": 11.11,
+      "low": 10.8,
+      "volume": 5702515
+    },
+    {
+      "date": "2023-12-15",
+      "price": 11.52,
+      "high": 11.58,
+      "low": 11.18,
+      "volume": 11192171
+    },
+    {
+      "date": "2023-12-19",
+      "price": 10.94,
+      "high": 11.15,
+      "low": 10.8,
+      "volume": 5053431
+    },
+    {
+      "date": "2023-12-21",
+      "price": 10.79,
+      "high": 10.95,
+      "low": 10.76,
+      "volume": 3028586
+    },
+    {
+      "date": "2023-12-27",
+      "price": 10.78,
+      "high": 10.9,
+      "low": 10.72,
+      "volume": 3119982
+    },
+    {
+      "date": "2023-12-29",
+      "price": 10.72,
+      "high": 10.72,
+      "low": 10.56,
+      "volume": 2813031
+    },
+    {
+      "date": "2024-01-03",
+      "price": 11.02,
+      "high": 11.15,
+      "low": 10.9,
+      "volume": 5292382
+    },
+    {
+      "date": "2024-01-05",
+      "price": 11.63,
+      "high": 11.65,
+      "low": 11.16,
+      "volume": 8765681
+    },
+    {
+      "date": "2024-01-09",
+      "price": 11.84,
+      "high": 11.9,
+      "low": 11.65,
+      "volume": 6135752
+    },
+    {
+      "date": "2024-01-11",
+      "price": 12.58,
+      "high": 12.7,
+      "low": 12.05,
+      "volume": 21747375
+    },
+    {
+      "date": "2024-01-15",
+      "price": 12.11,
+      "high": 12.17,
+      "low": 11.91,
+      "volume": 6128343
+    },
+    {
+      "date": "2024-01-17",
+      "price": 11.88,
+      "high": 11.93,
+      "low": 11.55,
+      "volume": 6664495
+    },
+    {
+      "date": "2024-01-19",
+      "price": 12.1,
+      "high": 12.44,
+      "low": 12.06,
+      "volume": 14332970
+    },
+    {
+      "date": "2024-01-23",
+      "price": 12.81,
+      "high": 13.05,
+      "low": 12.5,
+      "volume": 16091678
+    },
+    {
+      "date": "2024-01-25",
+      "price": 13.41,
+      "high": 13.6,
+      "low": 13.27,
+      "volume": 10144390
+    },
+    {
+      "date": "2024-01-29",
+      "price": 13.24,
+      "high": 13.35,
+      "low": 13.06,
+      "volume": 7468213
+    },
+    {
+      "date": "2024-01-31",
+      "price": 12.97,
+      "high": 13.09,
+      "low": 12.75,
+      "volume": 5183336
+    },
+    {
+      "date": "2024-02-02",
+      "price": 13.65,
+      "high": 13.82,
+      "low": 13.23,
+      "volume": 12905179
+    },
+    {
+      "date": "2024-02-06",
+      "price": 14.55,
+      "high": 14.57,
+      "low": 14.03,
+      "volume": 7492446
+    },
+    {
+      "date": "2024-02-08",
+      "price": 14.66,
+      "high": 14.74,
+      "low": 14.48,
+      "volume": 4544280
+    },
+    {
+      "date": "2024-02-12",
+      "price": 14.88,
+      "high": 14.88,
+      "low": 14.55,
+      "volume": 5584411
+    },
+    {
+      "date": "2024-02-14",
+      "price": 15.08,
+      "high": 15.14,
+      "low": 14.7,
+      "volume": 7100083
+    },
+    {
+      "date": "2024-02-16",
+      "price": 16.57,
+      "high": 17.1,
+      "low": 15.88,
+      "volume": 34738481
+    },
+    {
+      "date": "2024-02-20",
+      "price": 17.65,
+      "high": 17.65,
+      "low": 16.45,
+      "volume": 18042929
+    },
+    {
+      "date": "2024-02-22",
+      "price": 16.93,
+      "high": 17.77,
+      "low": 16.65,
+      "volume": 15414925
+    },
+    {
+      "date": "2024-02-26",
+      "price": 16.98,
+      "high": 17.09,
+      "low": 16.58,
+      "volume": 7356626
+    },
+    {
+      "date": "2024-02-28",
+      "price": 17.14,
+      "high": 17.67,
+      "low": 17.08,
+      "volume": 9645775
+    },
+    {
+      "date": "2024-03-01",
+      "price": 17.57,
+      "high": 17.82,
+      "low": 17.45,
+      "volume": 8024504
+    },
+    {
+      "date": "2024-03-05",
+      "price": 17.76,
+      "high": 17.82,
+      "low": 17.46,
+      "volume": 6093523
+    },
+    {
+      "date": "2024-03-07",
+      "price": 17.18,
+      "high": 17.6,
+      "low": 17.06,
+      "volume": 9924777
+    },
+    {
+      "date": "2024-03-11",
+      "price": 17.36,
+      "high": 17.79,
+      "low": 16.92,
+      "volume": 6218422
+    },
+    {
+      "date": "2024-03-13",
+      "price": 17.52,
+      "high": 17.52,
+      "low": 17.17,
+      "volume": 5731306
+    },
+    {
+      "date": "2024-03-15",
+      "price": 16.92,
+      "high": 17.05,
+      "low": 16.7,
+      "volume": 8205819
+    },
+    {
+      "date": "2024-03-19",
+      "price": 16.59,
+      "high": 16.65,
+      "low": 16.41,
+      "volume": 4734207
+    },
+    {
+      "date": "2024-03-21",
+      "price": 16.51,
+      "high": 16.87,
+      "low": 16.41,
+      "volume": 5006570
+    },
+    {
+      "date": "2024-03-25",
+      "price": 16.08,
+      "high": 16.08,
+      "low": 15.71,
+      "volume": 7469522
+    },
+    {
+      "date": "2024-03-27",
+      "price": 16.37,
+      "high": 16.48,
+      "low": 16.31,
+      "volume": 2045307
+    },
+    {
+      "date": "2024-04-03",
+      "price": 16.85,
+      "high": 16.85,
+      "low": 16.0,
+      "volume": 3808291
+    },
+    {
+      "date": "2024-04-05",
+      "price": 16.43,
+      "high": 17.17,
+      "low": 16.16,
+      "volume": 9569418
+    },
+    {
+      "date": "2024-04-09",
+      "price": 18.15,
+      "high": 18.4,
+      "low": 17.9,
+      "volume": 9504260
+    },
+    {
+      "date": "2024-04-11",
+      "price": 16.82,
+      "high": 17.81,
+      "low": 16.71,
+      "volume": 17472752
+    },
+    {
+      "date": "2024-04-15",
+      "price": 16.18,
+      "high": 16.6,
+      "low": 15.85,
+      "volume": 8883469
+    },
+    {
+      "date": "2024-04-17",
+      "price": 16.61,
+      "high": 16.79,
+      "low": 16.15,
+      "volume": 5290438
+    },
+    {
+      "date": "2024-04-19",
+      "price": 16.61,
+      "high": 16.69,
+      "low": 15.91,
+      "volume": 5870827
+    },
+    {
+      "date": "2024-04-23",
+      "price": 16.08,
+      "high": 16.67,
+      "low": 16.02,
+      "volume": 4289051
+    },
+    {
+      "date": "2024-04-25",
+      "price": 15.01,
+      "high": 15.7,
+      "low": 14.56,
+      "volume": 33041207
+    },
+    {
+      "date": "2024-04-29",
+      "price": 14.52,
+      "high": 14.93,
+      "low": 14.32,
+      "volume": 12080822
+    },
+    {
+      "date": "2024-05-02",
+      "price": 14.6,
+      "high": 14.75,
+      "low": 14.48,
+      "volume": 4130969
+    },
+    {
+      "date": "2024-05-06",
+      "price": 15.14,
+      "high": 15.28,
+      "low": 14.48,
+      "volume": 7968043
+    },
+    {
+      "date": "2024-05-08",
+      "price": 14.65,
+      "high": 14.84,
+      "low": 14.26,
+      "volume": 6548611
+    },
+    {
+      "date": "2024-05-13",
+      "price": 14.8,
+      "high": 15.02,
+      "low": 14.6,
+      "volume": 6592972
+    },
+    {
+      "date": "2024-05-15",
+      "price": 14.47,
+      "high": 14.89,
+      "low": 14.46,
+      "volume": 4369353
+    },
+    {
+      "date": "2024-05-21",
+      "price": 14.48,
+      "high": 14.8,
+      "low": 14.4,
+      "volume": 6069418
+    },
+    {
+      "date": "2024-05-23",
+      "price": 14.65,
+      "high": 14.83,
+      "low": 14.35,
+      "volume": 5379435
+    },
+    {
+      "date": "2024-05-27",
+      "price": 15.0,
+      "high": 15.1,
+      "low": 14.36,
+      "volume": 7465819
+    },
+    {
+      "date": "2024-05-29",
+      "price": 13.91,
+      "high": 14.58,
+      "low": 13.91,
+      "volume": 12723835
+    },
+    {
+      "date": "2024-05-31",
+      "price": 14.06,
+      "high": 14.32,
+      "low": 13.96,
+      "volume": 9295701
+    },
+    {
+      "date": "2024-06-04",
+      "price": 14.77,
+      "high": 15.07,
+      "low": 14.56,
+      "volume": 6588000
+    },
+    {
+      "date": "2024-06-06",
+      "price": 13.48,
+      "high": 14.46,
+      "low": 13.42,
+      "volume": 22594114
+    },
+    {
+      "date": "2024-06-10",
+      "price": 13.79,
+      "high": 13.86,
+      "low": 13.63,
+      "volume": 3260437
+    },
+    {
+      "date": "2024-06-12",
+      "price": 14.06,
+      "high": 14.06,
+      "low": 13.55,
+      "volume": 7010703
+    },
+    {
+      "date": "2024-06-14",
+      "price": 13.8,
+      "high": 14.35,
+      "low": 13.79,
+      "volume": 4330293
+    },
+    {
+      "date": "2024-06-18",
+      "price": 13.96,
+      "high": 14.22,
+      "low": 13.93,
+      "volume": 3523062
+    },
+    {
+      "date": "2024-06-20",
+      "price": 12.65,
+      "high": 13.56,
+      "low": 12.64,
+      "volume": 29294900
+    },
+    {
+      "date": "2024-06-24",
+      "price": 12.45,
+      "high": 12.77,
+      "low": 12.2,
+      "volume": 9005555
+    },
+    {
+      "date": "2024-06-26",
+      "price": 12.43,
+      "high": 12.72,
+      "low": 12.34,
+      "volume": 5179802
+    },
+    {
+      "date": "2024-06-28",
+      "price": 12.58,
+      "high": 12.59,
+      "low": 12.36,
+      "volume": 6108433
+    },
+    {
+      "date": "2024-07-02",
+      "price": 12.56,
+      "high": 12.7,
+      "low": 12.38,
+      "volume": 6442303
+    },
+    {
+      "date": "2024-07-04",
+      "price": 10.7,
+      "high": 11.7,
+      "low": 10.51,
+      "volume": 61326796
+    },
+    {
+      "date": "2024-07-08",
+      "price": 10.64,
+      "high": 10.82,
+      "low": 10.45,
+      "volume": 13028444
+    },
+    {
+      "date": "2024-07-10",
+      "price": 10.51,
+      "high": 10.51,
+      "low": 10.11,
+      "volume": 14023893
+    },
+    {
+      "date": "2024-07-12",
+      "price": 11.39,
+      "high": 11.44,
+      "low": 10.99,
+      "volume": 25218813
+    },
+    {
+      "date": "2024-07-16",
+      "price": 11.28,
+      "high": 11.34,
+      "low": 11.16,
+      "volume": 6384034
+    },
+    {
+      "date": "2024-07-18",
+      "price": 11.78,
+      "high": 11.88,
+      "low": 11.31,
+      "volume": 8828706
+    },
+    {
+      "date": "2024-07-22",
+      "price": 10.95,
+      "high": 11.44,
+      "low": 10.95,
+      "volume": 9742391
+    },
+    {
+      "date": "2024-07-24",
+      "price": 10.81,
+      "high": 11.02,
+      "low": 10.74,
+      "volume": 5531047
+    },
+    {
+      "date": "2024-07-26",
+      "price": 11.07,
+      "high": 11.16,
+      "low": 10.85,
+      "volume": 5426256
+    },
+    {
+      "date": "2024-07-30",
+      "price": 11.35,
+      "high": 11.39,
+      "low": 11.1,
+      "volume": 4655921
+    },
+    {
+      "date": "2024-08-01",
+      "price": 10.95,
+      "high": 11.42,
+      "low": 10.95,
+      "volume": 4784911
+    },
+    {
+      "date": "2024-08-05",
+      "price": 10.38,
+      "high": 10.55,
+      "low": 9.84,
+      "volume": 11996563
+    },
+    {
+      "date": "2024-08-07",
+      "price": 10.55,
+      "high": 10.74,
+      "low": 10.46,
+      "volume": 4192566
+    },
+    {
+      "date": "2024-08-09",
+      "price": 10.21,
+      "high": 10.4,
+      "low": 10.09,
+      "volume": 5537254
+    },
+    {
+      "date": "2024-08-13",
+      "price": 10.32,
+      "high": 10.39,
+      "low": 10.19,
+      "volume": 2868416
+    },
+    {
+      "date": "2024-08-15",
+      "price": 10.3,
+      "high": 10.34,
+      "low": 10.1,
+      "volume": 4563028
+    },
+    {
+      "date": "2024-08-19",
+      "price": 10.36,
+      "high": 10.56,
+      "low": 10.28,
+      "volume": 4092457
+    },
+    {
+      "date": "2024-08-21",
+      "price": 10.53,
+      "high": 10.57,
+      "low": 10.3,
+      "volume": 3813051
+    },
+    {
+      "date": "2024-08-23",
+      "price": 10.9,
+      "high": 10.9,
+      "low": 10.5,
+      "volume": 8763455
+    },
+    {
+      "date": "2024-08-27",
+      "price": 10.87,
+      "high": 11.05,
+      "low": 10.52,
+      "volume": 5256668
+    },
+    {
+      "date": "2024-08-29",
+      "price": 10.73,
+      "high": 10.85,
+      "low": 10.66,
+      "volume": 2626021
+    },
+    {
+      "date": "2024-09-02",
+      "price": 10.87,
+      "high": 11.0,
+      "low": 10.85,
+      "volume": 2767586
+    },
+    {
+      "date": "2024-09-04",
+      "price": 11.67,
+      "high": 11.72,
+      "low": 11.24,
+      "volume": 6221614
+    },
+    {
+      "date": "2024-09-06",
+      "price": 10.51,
+      "high": 11.13,
+      "low": 10.51,
+      "volume": 10118296
+    },
+    {
+      "date": "2024-09-10",
+      "price": 10.78,
+      "high": 10.96,
+      "low": 10.72,
+      "volume": 2852139
+    },
+    {
+      "date": "2024-09-12",
+      "price": 10.99,
+      "high": 11.17,
+      "low": 10.95,
+      "volume": 4634417
+    },
+    {
+      "date": "2024-09-16",
+      "price": 11.34,
+      "high": 11.35,
+      "low": 11.09,
+      "volume": 2309339
+    },
+    {
+      "date": "2024-09-18",
+      "price": 11.95,
+      "high": 11.99,
+      "low": 11.73,
+      "volume": 6221581
+    },
+    {
+      "date": "2024-09-20",
+      "price": 12.05,
+      "high": 12.29,
+      "low": 11.98,
+      "volume": 5654361
+    },
+    {
+      "date": "2024-09-24",
+      "price": 12.15,
+      "high": 12.19,
+      "low": 11.85,
+      "volume": 4988374
+    },
+    {
+      "date": "2024-09-26",
+      "price": 12.65,
+      "high": 12.76,
+      "low": 12.32,
+      "volume": 6361608
+    },
+    {
+      "date": "2024-09-30",
+      "price": 12.96,
+      "high": 12.96,
+      "low": 12.59,
+      "volume": 5471437
+    },
+    {
+      "date": "2024-10-02",
+      "price": 12.06,
+      "high": 12.4,
+      "low": 11.87,
+      "volume": 9059422
+    },
+    {
+      "date": "2024-10-04",
+      "price": 10.9,
+      "high": 12.22,
+      "low": 10.72,
+      "volume": 24894364
+    },
+    {
+      "date": "2024-10-08",
+      "price": 11.82,
+      "high": 11.88,
+      "low": 11.48,
+      "volume": 4106020
+    },
+    {
+      "date": "2024-10-10",
+      "price": 11.72,
+      "high": 11.94,
+      "low": 11.2,
+      "volume": 5256576
+    },
+    {
+      "date": "2024-10-14",
+      "price": 12.34,
+      "high": 12.36,
+      "low": 11.7,
+      "volume": 4766517
+    },
+    {
+      "date": "2024-10-16",
+      "price": 12.23,
+      "high": 12.5,
+      "low": 12.06,
+      "volume": 3513098
+    },
+    {
+      "date": "2024-10-18",
+      "price": 12.01,
+      "high": 12.24,
+      "low": 12.01,
+      "volume": 3140630
+    },
+    {
+      "date": "2024-10-22",
+      "price": 11.5,
+      "high": 11.8,
+      "low": 11.49,
+      "volume": 3798573
+    },
+    {
+      "date": "2024-10-24",
+      "price": 11.29,
+      "high": 11.57,
+      "low": 11.24,
+      "volume": 6141765
+    },
+    {
+      "date": "2024-10-28",
+      "price": 9.87,
+      "high": 10.11,
+      "low": 9.7,
+      "volume": 12741444
+    },
+    {
+      "date": "2024-10-30",
+      "price": 10.44,
+      "high": 10.57,
+      "low": 10.15,
+      "volume": 7432855
+    },
+    {
+      "date": "2024-11-01",
+      "price": 10.57,
+      "high": 10.68,
+      "low": 10.43,
+      "volume": 3478115
+    },
+    {
+      "date": "2024-11-05",
+      "price": 10.47,
+      "high": 10.69,
+      "low": 10.26,
+      "volume": 5403795
+    },
+    {
+      "date": "2024-11-07",
+      "price": 10.73,
+      "high": 10.77,
+      "low": 10.4,
+      "volume": 2804101
+    },
+    {
+      "date": "2024-11-11",
+      "price": 11.2,
+      "high": 11.31,
+      "low": 10.86,
+      "volume": 4915999
+    },
+    {
+      "date": "2024-11-13",
+      "price": 10.62,
+      "high": 10.85,
+      "low": 10.57,
+      "volume": 2523376
+    },
+    {
+      "date": "2024-11-15",
+      "price": 11.03,
+      "high": 11.23,
+      "low": 10.81,
+      "volume": 4017929
+    },
+    {
+      "date": "2024-11-19",
+      "price": 11.01,
+      "high": 11.23,
+      "low": 10.8,
+      "volume": 3850847
+    },
+    {
+      "date": "2024-11-21",
+      "price": 11.02,
+      "high": 11.08,
+      "low": 10.76,
+      "volume": 2734049
+    },
+    {
+      "date": "2024-11-25",
+      "price": 11.29,
+      "high": 11.3,
+      "low": 10.84,
+      "volume": 8288198
+    },
+    {
+      "date": "2024-11-27",
+      "price": 11.05,
+      "high": 11.32,
+      "low": 10.82,
+      "volume": 4429275
+    },
+    {
+      "date": "2024-11-29",
+      "price": 11.24,
+      "high": 11.36,
+      "low": 11.15,
+      "volume": 3096041
+    },
+    {
+      "date": "2024-12-03",
+      "price": 10.97,
+      "high": 11.05,
+      "low": 10.69,
+      "volume": 4012631
+    },
+    {
+      "date": "2024-12-05",
+      "price": 11.65,
+      "high": 11.68,
+      "low": 11.1,
+      "volume": 11420621
+    },
+    {
+      "date": "2024-12-09",
+      "price": 11.6,
+      "high": 11.8,
+      "low": 11.47,
+      "volume": 2943930
+    },
+    {
+      "date": "2024-12-11",
+      "price": 11.31,
+      "high": 11.56,
+      "low": 11.26,
+      "volume": 3216839
+    },
+    {
+      "date": "2024-12-13",
+      "price": 11.3,
+      "high": 11.38,
+      "low": 11.19,
+      "volume": 4059221
+    },
+    {
+      "date": "2024-12-17",
+      "price": 11.15,
+      "high": 11.15,
+      "low": 10.91,
+      "volume": 5633313
+    },
+    {
+      "date": "2024-12-19",
+      "price": 10.98,
+      "high": 11.14,
+      "low": 10.85,
+      "volume": 6367146
+    },
+    {
+      "date": "2024-12-23",
+      "price": 11.1,
+      "high": 11.18,
+      "low": 10.9,
+      "volume": 2905020
+    },
+    {
+      "date": "2024-12-30",
+      "price": 11.0,
+      "high": 11.06,
+      "low": 10.87,
+      "volume": 3193551
+    },
+    {
+      "date": "2025-01-03",
+      "price": 11.17,
+      "high": 11.41,
+      "low": 11.15,
+      "volume": 3387678
+    },
+    {
+      "date": "2025-01-07",
+      "price": 10.84,
+      "high": 11.02,
+      "low": 10.73,
+      "volume": 6095980
+    },
+    {
+      "date": "2025-01-09",
+      "price": 10.84,
+      "high": 11.2,
+      "low": 10.84,
+      "volume": 3126179
+    },
+    {
+      "date": "2025-01-13",
+      "price": 10.02,
+      "high": 10.12,
+      "low": 9.78,
+      "volume": 15486400
+    },
+    {
+      "date": "2025-01-15",
+      "price": 10.08,
+      "high": 10.21,
+      "low": 9.95,
+      "volume": 7765347
+    },
+    {
+      "date": "2025-01-17",
+      "price": 10.32,
+      "high": 10.37,
+      "low": 10.12,
+      "volume": 4271298
+    },
+    {
+      "date": "2025-01-21",
+      "price": 10.6,
+      "high": 10.71,
+      "low": 10.51,
+      "volume": 2523952
+    },
+    {
+      "date": "2025-01-23",
+      "price": 10.49,
+      "high": 10.56,
+      "low": 10.39,
+      "volume": 2404537
+    },
+    {
+      "date": "2025-01-27",
+      "price": 10.6,
+      "high": 10.66,
+      "low": 10.4,
+      "volume": 3537419
+    },
+    {
+      "date": "2025-01-29",
+      "price": 10.99,
+      "high": 11.12,
+      "low": 10.82,
+      "volume": 5404230
+    },
+    {
+      "date": "2025-01-31",
+      "price": 10.85,
+      "high": 11.03,
+      "low": 10.85,
+      "volume": 3451813
+    },
+    {
+      "date": "2025-02-04",
+      "price": 10.59,
+      "high": 10.67,
+      "low": 10.41,
+      "volume": 3431119
+    },
+    {
+      "date": "2025-02-06",
+      "price": 11.2,
+      "high": 11.26,
+      "low": 10.7,
+      "volume": 8597887
+    },
+    {
+      "date": "2025-02-10",
+      "price": 11.07,
+      "high": 11.31,
+      "low": 11.02,
+      "volume": 3612330
+    },
+    {
+      "date": "2025-02-12",
+      "price": 10.88,
+      "high": 11.25,
+      "low": 10.86,
+      "volume": 5389913
+    },
+    {
+      "date": "2025-02-14",
+      "price": 11.59,
+      "high": 11.89,
+      "low": 11.2,
+      "volume": 8789035
+    },
+    {
+      "date": "2025-02-18",
+      "price": 11.56,
+      "high": 11.9,
+      "low": 11.51,
+      "volume": 3925765
+    },
+    {
+      "date": "2025-02-20",
+      "price": 11.07,
+      "high": 11.32,
+      "low": 11.04,
+      "volume": 2613460
+    },
+    {
+      "date": "2025-02-24",
+      "price": 11.06,
+      "high": 11.23,
+      "low": 10.99,
+      "volume": 2603641
+    },
+    {
+      "date": "2025-02-26",
+      "price": 11.51,
+      "high": 11.6,
+      "low": 11.26,
+      "volume": 3663076
+    },
+    {
+      "date": "2025-02-28",
+      "price": 11.45,
+      "high": 11.54,
+      "low": 11.08,
+      "volume": 6369469
+    },
+    {
+      "date": "2025-03-04",
+      "price": 10.87,
+      "high": 11.38,
+      "low": 10.82,
+      "volume": 7379241
+    },
+    {
+      "date": "2025-03-06",
+      "price": 11.85,
+      "high": 12.08,
+      "low": 11.39,
+      "volume": 11478308
+    },
+    {
+      "date": "2025-03-10",
+      "price": 11.32,
+      "high": 11.74,
+      "low": 11.23,
+      "volume": 3585854
+    },
+    {
+      "date": "2025-03-12",
+      "price": 10.66,
+      "high": 11.1,
+      "low": 10.56,
+      "volume": 7423200
+    },
+    {
+      "date": "2025-03-14",
+      "price": 10.98,
+      "high": 11.06,
+      "low": 10.64,
+      "volume": 6152765
+    },
+    {
+      "date": "2025-03-18",
+      "price": 11.6,
+      "high": 11.74,
+      "low": 11.52,
+      "volume": 4777260
+    },
+    {
+      "date": "2025-03-20",
+      "price": 11.52,
+      "high": 11.7,
+      "low": 11.43,
+      "volume": 3301371
+    },
+    {
+      "date": "2025-03-24",
+      "price": 11.52,
+      "high": 11.76,
+      "low": 11.48,
+      "volume": 3857127
+    },
+    {
+      "date": "2025-03-26",
+      "price": 12.22,
+      "high": 12.26,
+      "low": 12.0,
+      "volume": 7934199
+    },
+    {
+      "date": "2025-03-28",
+      "price": 11.91,
+      "high": 12.36,
+      "low": 11.9,
+      "volume": 8918604
+    },
+    {
+      "date": "2025-04-01",
+      "price": 12.67,
+      "high": 12.92,
+      "low": 12.26,
+      "volume": 11591024
+    },
+    {
+      "date": "2025-04-03",
+      "price": 12.43,
+      "high": 12.59,
+      "low": 11.96,
+      "volume": 9220563
+    },
+    {
+      "date": "2025-04-07",
+      "price": 12.02,
+      "high": 12.15,
+      "low": 10.92,
+      "volume": 14517329
+    },
+    {
+      "date": "2025-04-09",
+      "price": 11.91,
+      "high": 12.0,
+      "low": 11.3,
+      "volume": 13278528
+    },
+    {
+      "date": "2025-04-11",
+      "price": 11.82,
+      "high": 12.34,
+      "low": 11.61,
+      "volume": 11579504
+    },
+    {
+      "date": "2025-04-15",
+      "price": 12.54,
+      "high": 12.63,
+      "low": 12.31,
+      "volume": 5098979
+    },
+    {
+      "date": "2025-04-22",
+      "price": 12.66,
+      "high": 12.84,
+      "low": 12.32,
+      "volume": 6428200
+    },
+    {
+      "date": "2025-04-24",
+      "price": 13.18,
+      "high": 13.29,
+      "low": 13.02,
+      "volume": 3550681
+    },
+    {
+      "date": "2025-04-28",
+      "price": 13.7,
+      "high": 13.72,
+      "low": 13.06,
+      "volume": 6425000
+    },
+    {
+      "date": "2025-04-30",
+      "price": 13.61,
+      "high": 13.74,
+      "low": 13.47,
+      "volume": 6793481
+    },
+    {
+      "date": "2025-05-05",
+      "price": 14.52,
+      "high": 14.78,
+      "low": 13.85,
+      "volume": 9475061
+    },
+    {
+      "date": "2025-05-07",
+      "price": 14.47,
+      "high": 14.67,
+      "low": 14.3,
+      "volume": 5447165
+    },
+    {
+      "date": "2025-05-09",
+      "price": 13.8,
+      "high": 14.04,
+      "low": 13.53,
+      "volume": 11511943
+    },
+    {
+      "date": "2025-05-13",
+      "price": 13.77,
+      "high": 14.16,
+      "low": 13.77,
+      "volume": 7797339
+    },
+    {
+      "date": "2025-05-15",
+      "price": 13.7,
+      "high": 13.73,
+      "low": 13.27,
+      "volume": 5650372
+    },
+    {
+      "date": "2025-05-19",
+      "price": 14.05,
+      "high": 14.08,
+      "low": 13.56,
+      "volume": 8528432
+    },
+    {
+      "date": "2025-05-21",
+      "price": 14.04,
+      "high": 14.19,
+      "low": 13.86,
+      "volume": 7213238
+    },
+    {
+      "date": "2025-05-23",
+      "price": 13.08,
+      "high": 13.4,
+      "low": 12.95,
+      "volume": 7353634
+    },
+    {
+      "date": "2025-05-27",
+      "price": 13.66,
+      "high": 13.7,
+      "low": 13.14,
+      "volume": 8973421
+    },
+    {
+      "date": "2025-05-30",
+      "price": 14.28,
+      "high": 14.35,
+      "low": 13.69,
+      "volume": 19671943
+    },
+    {
+      "date": "2025-06-03",
+      "price": 14.06,
+      "high": 14.43,
+      "low": 14.05,
+      "volume": 4755655
+    },
+    {
+      "date": "2025-06-05",
+      "price": 13.74,
+      "high": 14.08,
+      "low": 13.71,
+      "volume": 8491825
+    },
+    {
+      "date": "2025-06-10",
+      "price": 13.66,
+      "high": 13.81,
+      "low": 13.57,
+      "volume": 5948532
+    },
+    {
+      "date": "2025-06-12",
+      "price": 13.28,
+      "high": 13.68,
+      "low": 13.08,
+      "volume": 16790507
+    },
+    {
+      "date": "2025-06-16",
+      "price": 13.11,
+      "high": 13.11,
+      "low": 12.62,
+      "volume": 10778929
+    },
+    {
+      "date": "2025-06-18",
+      "price": 12.82,
+      "high": 12.89,
+      "low": 12.68,
+      "volume": 5019340
+    },
+    {
+      "date": "2025-06-20",
+      "price": 12.86,
+      "high": 12.98,
+      "low": 12.61,
+      "volume": 7604882
+    },
+    {
+      "date": "2025-06-24",
+      "price": 13.26,
+      "high": 13.4,
+      "low": 12.98,
+      "volume": 19866086
+    },
+    {
+      "date": "2025-06-26",
+      "price": 13.6,
+      "high": 13.75,
+      "low": 13.45,
+      "volume": 4581293
+    },
+    {
+      "date": "2025-06-30",
+      "price": 14.6,
+      "high": 14.62,
+      "low": 14.33,
+      "volume": 8450206
+    },
+    {
+      "date": "2025-07-02",
+      "price": 14.25,
+      "high": 14.55,
+      "low": 14.22,
+      "volume": 6959778
+    },
+    {
+      "date": "2025-07-04",
+      "price": 14.6,
+      "high": 15.09,
+      "low": 14.58,
+      "volume": 13495595
+    },
+    {
+      "date": "2025-07-08",
+      "price": 15.07,
+      "high": 15.14,
+      "low": 14.83,
+      "volume": 8337921
+    },
+    {
+      "date": "2025-07-10",
+      "price": 15.68,
+      "high": 15.7,
+      "low": 15.15,
+      "volume": 12669563
+    },
+    {
+      "date": "2025-07-14",
+      "price": 18.18,
+      "high": 18.23,
+      "low": 17.35,
+      "volume": 20435972
+    },
+    {
+      "date": "2025-07-16",
+      "price": 18.11,
+      "high": 18.11,
+      "low": 17.72,
+      "volume": 7658083
+    },
+    {
+      "date": "2025-07-18",
+      "price": 17.64,
+      "high": 18.08,
+      "low": 17.6,
+      "volume": 8474029
+    },
+    {
+      "date": "2025-07-22",
+      "price": 17.32,
+      "high": 17.61,
+      "low": 17.1,
+      "volume": 9621523
+    },
+    {
+      "date": "2025-07-24",
+      "price": 16.9,
+      "high": 17.15,
+      "low": 16.83,
+      "volume": 8523256
+    },
+    {
+      "date": "2025-07-28",
+      "price": 16.81,
+      "high": 17.33,
+      "low": 16.78,
+      "volume": 7313140
+    },
+    {
+      "date": "2025-07-30",
+      "price": 17.1,
+      "high": 17.45,
+      "low": 16.94,
+      "volume": 6954847
+    },
+    {
+      "date": "2025-08-01",
+      "price": 16.8,
+      "high": 17.19,
+      "low": 16.71,
+      "volume": 6509522
+    },
+    {
+      "date": "2025-08-05",
+      "price": 16.54,
+      "high": 16.98,
+      "low": 16.33,
+      "volume": 8205031
+    },
+    {
+      "date": "2025-08-07",
+      "price": 16.47,
+      "high": 16.71,
+      "low": 16.25,
+      "volume": 5946235
+    },
+    {
+      "date": "2025-08-11",
+      "price": 16.7,
+      "high": 16.7,
+      "low": 16.41,
+      "volume": 4726904
+    },
+    {
+      "date": "2025-08-13",
+      "price": 16.01,
+      "high": 16.17,
+      "low": 15.9,
+      "volume": 6866162
+    },
+    {
+      "date": "2025-08-15",
+      "price": 16.2,
+      "high": 16.23,
+      "low": 16.02,
+      "volume": 4388061
+    },
+    {
+      "date": "2025-08-19",
+      "price": 16.6,
+      "high": 16.67,
+      "low": 16.27,
+      "volume": 5559085
+    },
+    {
+      "date": "2025-08-21",
+      "price": 16.39,
+      "high": 16.57,
+      "low": 16.23,
+      "volume": 4680258
+    },
+    {
+      "date": "2025-08-25",
+      "price": 17.16,
+      "high": 17.29,
+      "low": 16.59,
+      "volume": 9429229
+    },
+    {
+      "date": "2025-08-27",
+      "price": 16.85,
+      "high": 17.26,
+      "low": 16.85,
+      "volume": 3903128
+    },
+    {
+      "date": "2025-08-29",
+      "price": 17.0,
+      "high": 17.2,
+      "low": 16.92,
+      "volume": 4099503
+    },
+    {
+      "date": "2025-09-02",
+      "price": 16.15,
+      "high": 16.7,
+      "low": 16.08,
+      "volume": 6305912
+    },
+    {
+      "date": "2025-09-04",
+      "price": 16.09,
+      "high": 16.41,
+      "low": 15.6,
+      "volume": 11212435
+    },
+    {
+      "date": "2025-09-08",
+      "price": 15.91,
+      "high": 16.08,
+      "low": 15.8,
+      "volume": 3029524
+    },
+    {
+      "date": "2025-09-10",
+      "price": 16.24,
+      "high": 16.31,
+      "low": 16.05,
+      "volume": 3267905
+    },
+    {
+      "date": "2025-09-12",
+      "price": 16.49,
+      "high": 16.9,
+      "low": 16.49,
+      "volume": 2622536
+    },
+    {
+      "date": "2025-09-16",
+      "price": 16.35,
+      "high": 16.47,
+      "low": 16.24,
+      "volume": 2713616
+    },
+    {
+      "date": "2025-09-18",
+      "price": 16.32,
+      "high": 16.47,
+      "low": 16.22,
+      "volume": 2468942
+    },
+    {
+      "date": "2025-09-22",
+      "price": 15.98,
+      "high": 16.14,
+      "low": 15.88,
+      "volume": 2431675
+    },
+    {
+      "date": "2025-09-24",
+      "price": 15.91,
+      "high": 16.15,
+      "low": 15.86,
+      "volume": 2508067
+    },
+    {
+      "date": "2025-09-26",
+      "price": 15.73,
+      "high": 16.02,
+      "low": 15.7,
+      "volume": 5461828
+    },
+    {
+      "date": "2025-09-30",
+      "price": 15.9,
+      "high": 16.05,
+      "low": 15.6,
+      "volume": 4554636
+    },
+    {
+      "date": "2025-10-02",
+      "price": 15.47,
+      "high": 15.9,
+      "low": 15.47,
+      "volume": 3399196
+    },
+    {
+      "date": "2025-10-06",
+      "price": 15.4,
+      "high": 16.03,
+      "low": 15.4,
+      "volume": 6055556
+    },
+    {
+      "date": "2025-10-08",
+      "price": 15.2,
+      "high": 15.27,
+      "low": 15.02,
+      "volume": 5243431
+    },
+    {
+      "date": "2025-10-10",
+      "price": 15.71,
+      "high": 15.88,
+      "low": 15.56,
+      "volume": 4211928
+    },
+    {
+      "date": "2025-10-14",
+      "price": 16.96,
+      "high": 16.96,
+      "low": 16.33,
+      "volume": 6437216
+    },
+    {
+      "date": "2025-10-16",
+      "price": 16.67,
+      "high": 16.75,
+      "low": 16.52,
+      "volume": 2382495
+    },
+    {
+      "date": "2025-10-20",
+      "price": 16.77,
+      "high": 16.93,
+      "low": 16.65,
+      "volume": 2602051
+    },
+    {
+      "date": "2025-10-22",
+      "price": 15.55,
+      "high": 17.04,
+      "low": 15.48,
+      "volume": 21659159
+    },
+    {
+      "date": "2025-10-24",
+      "price": 15.32,
+      "high": 15.62,
+      "low": 15.19,
+      "volume": 6262220
+    },
+    {
+      "date": "2025-10-28",
+      "price": 15.2,
+      "high": 15.45,
+      "low": 15.11,
+      "volume": 2984339
+    },
+    {
+      "date": "2025-10-30",
+      "price": 15.6,
+      "high": 15.6,
+      "low": 15.23,
+      "volume": 5051417
+    },
+    {
+      "date": "2025-11-03",
+      "price": 15.91,
+      "high": 16.02,
+      "low": 15.63,
+      "volume": 3947987
+    },
+    {
+      "date": "2025-11-05",
+      "price": 15.28,
+      "high": 15.61,
+      "low": 15.14,
+      "volume": 3593290
+    },
+    {
+      "date": "2025-11-07",
+      "price": 15.1,
+      "high": 15.13,
+      "low": 15.0,
+      "volume": 5939255
+    },
+    {
+      "date": "2025-11-11",
+      "price": 15.12,
+      "high": 15.23,
+      "low": 15.04,
+      "volume": 2565321
+    },
+    {
+      "date": "2025-11-13",
+      "price": 15.72,
+      "high": 15.73,
+      "low": 15.2,
+      "volume": 5051677
+    },
+    {
+      "date": "2025-11-17",
+      "price": 15.35,
+      "high": 15.6,
+      "low": 15.19,
+      "volume": 2977433
+    },
+    {
+      "date": "2025-11-19",
+      "price": 15.47,
+      "high": 15.47,
+      "low": 14.98,
+      "volume": 3691649
+    },
+    {
+      "date": "2025-11-21",
+      "price": 15.64,
+      "high": 15.72,
+      "low": 15.32,
+      "volume": 2796279
+    },
+    {
+      "date": "2025-11-25",
+      "price": 17.0,
+      "high": 17.05,
+      "low": 16.36,
+      "volume": 9084153
+    },
+    {
+      "date": "2025-11-27",
+      "price": 17.04,
+      "high": 17.63,
+      "low": 17.0,
+      "volume": 5308557
+    },
+    {
+      "date": "2025-12-01",
+      "price": 17.34,
+      "high": 17.56,
+      "low": 17.14,
+      "volume": 3070611
+    },
+    {
+      "date": "2025-12-03",
+      "price": 17.4,
+      "high": 17.66,
+      "low": 17.19,
+      "volume": 3196193
+    },
+    {
+      "date": "2025-12-05",
+      "price": 17.12,
+      "high": 17.3,
+      "low": 16.99,
+      "volume": 3542940
+    },
+    {
+      "date": "2025-12-09",
+      "price": 17.17,
+      "high": 17.19,
+      "low": 16.96,
+      "volume": 2722033
+    },
+    {
+      "date": "2025-12-11",
+      "price": 17.2,
+      "high": 17.47,
+      "low": 17.1,
+      "volume": 2126836
+    },
+    {
+      "date": "2025-12-15",
+      "price": 17.57,
+      "high": 17.8,
+      "low": 17.47,
+      "volume": 2755850
+    },
+    {
+      "date": "2025-12-17",
+      "price": 17.48,
+      "high": 17.72,
+      "low": 17.41,
+      "volume": 4621795
+    },
+    {
+      "date": "2025-12-19",
+      "price": 17.4,
+      "high": 17.53,
+      "low": 17.29,
+      "volume": 5095847
+    },
+    {
+      "date": "2025-12-23",
+      "price": 17.28,
+      "high": 17.35,
+      "low": 17.16,
+      "volume": 2739948
+    },
+    {
+      "date": "2025-12-30",
+      "price": 17.45,
+      "high": 17.47,
+      "low": 17.26,
+      "volume": 1920586
+    },
+    {
+      "date": "2026-01-05",
+      "price": 17.43,
+      "high": 17.83,
+      "low": 17.34,
+      "volume": 5503909
+    },
+    {
+      "date": "2026-01-07",
+      "price": 16.47,
+      "high": 17.16,
+      "low": 16.47,
+      "volume": 8955318
+    },
+    {
+      "date": "2026-01-09",
+      "price": 16.12,
+      "high": 16.55,
+      "low": 16.12,
+      "volume": 5795478
+    },
+    {
+      "date": "2026-01-13",
+      "price": 15.87,
+      "high": 15.88,
+      "low": 15.65,
+      "volume": 4515493
+    },
+    {
+      "date": "2026-01-15",
+      "price": 16.38,
+      "high": 16.4,
+      "low": 16.1,
+      "volume": 6525707
+    },
+    {
+      "date": "2026-01-19",
+      "price": 15.85,
+      "high": 16.09,
+      "low": 15.85,
+      "volume": 3419785
+    },
+    {
+      "date": "2026-01-21",
+      "price": 15.8,
+      "high": 15.8,
+      "low": 15.24,
+      "volume": 8359628
+    },
+    {
+      "date": "2026-01-23",
+      "price": 16.02,
+      "high": 16.32,
+      "low": 15.86,
+      "volume": 6453363
+    },
+    {
+      "date": "2026-01-27",
+      "price": 16.01,
+      "high": 16.14,
+      "low": 15.82,
+      "volume": 4904839
+    },
+    {
+      "date": "2026-01-29",
+      "price": 16.09,
+      "high": 16.41,
+      "low": 16.01,
+      "volume": 8505303
+    },
+    {
+      "date": "2026-02-02",
+      "price": 16.12,
+      "high": 16.5,
+      "low": 16.05,
+      "volume": 3398643
+    },
+    {
+      "date": "2026-02-04",
+      "price": 16.67,
+      "high": 16.68,
+      "low": 16.36,
+      "volume": 3853145
+    },
+    {
+      "date": "2026-02-06",
+      "price": 16.59,
+      "high": 16.59,
+      "low": 16.09,
+      "volume": 7891681
+    },
+    {
+      "date": "2026-02-10",
+      "price": 16.95,
+      "high": 17.33,
+      "low": 16.86,
+      "volume": 5116916
+    },
+    {
+      "date": "2026-02-12",
+      "price": 17.06,
+      "high": 17.1,
+      "low": 16.8,
+      "volume": 5717874
+    },
+    {
+      "date": "2026-02-16",
+      "price": 17.56,
+      "high": 18.05,
+      "low": 17.11,
+      "volume": 11790856
+    },
+    {
+      "date": "2026-02-18",
+      "price": 17.44,
+      "high": 17.76,
+      "low": 17.33,
+      "volume": 5788795
+    },
+    {
+      "date": "2026-02-20",
+      "price": 17.59,
+      "high": 17.64,
+      "low": 17.34,
+      "volume": 3353666
+    },
+    {
+      "date": "2026-02-24",
+      "price": 16.85,
+      "high": 17.14,
+      "low": 16.85,
+      "volume": 3757413
+    },
+    {
+      "date": "2026-02-26",
+      "price": 17.1,
+      "high": 17.24,
+      "low": 16.7,
+      "volume": 4844511
+    },
+    {
+      "date": "2026-03-02",
+      "price": 15.8,
+      "high": 15.98,
+      "low": 15.48,
+      "volume": 18980494
+    },
+    {
+      "date": "2026-03-04",
+      "price": 15.84,
+      "high": 15.9,
+      "low": 15.02,
+      "volume": 9174802
+    },
+    {
+      "date": "2026-03-06",
+      "price": 14.9,
+      "high": 15.49,
+      "low": 14.72,
+      "volume": 14608174
+    },
+    {
+      "date": "2026-03-10",
+      "price": 14.9,
+      "high": 15.4,
+      "low": 14.64,
+      "volume": 12344920
+    },
+    {
+      "date": "2026-03-12",
+      "price": 14.47,
+      "high": 14.73,
+      "low": 14.4,
+      "volume": 11378535
+    },
+    {
+      "date": "2026-03-16",
+      "price": 14.7,
+      "high": 14.7,
+      "low": 14.38,
+      "volume": 9014592
+    },
+    {
+      "date": "2026-03-18",
+      "price": 14.9,
+      "high": 15.2,
+      "low": 14.81,
+      "volume": 12882177
+    },
+    {
+      "date": "2026-03-20",
+      "price": 14.4,
+      "high": 14.76,
+      "low": 14.4,
+      "volume": 26021263
+    },
+    {
+      "date": "2026-03-24",
+      "price": 14.03,
+      "high": 14.28,
+      "low": 13.88,
+      "volume": 7014574
+    },
+    {
+      "date": "2026-03-26",
+      "price": 14.27,
+      "high": 14.32,
+      "low": 13.9,
+      "volume": 6025424
+    },
+    {
+      "date": "2026-03-30",
+      "price": 13.95,
+      "high": 14.07,
+      "low": 13.82,
+      "volume": 6608014
+    },
+    {
+      "date": "2026-04-01",
+      "price": 14.72,
+      "high": 14.99,
+      "low": 14.72,
+      "volume": 10865780
+    },
+    {
+      "date": "2026-04-08",
+      "price": 15.31,
+      "high": 15.44,
+      "low": 15.03,
+      "volume": 23460420
+    },
+    {
+      "date": "2026-04-10",
+      "price": 15.03,
+      "high": 15.17,
+      "low": 14.76,
+      "volume": 13873672
+    },
+    {
+      "date": "2026-04-14",
+      "price": 14.46,
+      "high": 14.48,
+      "low": 14.25,
+      "volume": 11676511
+    },
+    {
+      "date": "2026-04-16",
+      "price": 13.95,
+      "high": 14.6,
+      "low": 13.95,
+      "volume": 13392372
+    },
+    {
+      "date": "2026-04-20",
+      "price": 14.09,
+      "high": 14.23,
+      "low": 14.02,
+      "volume": 11602778
+    },
+    {
+      "date": "2026-04-22",
+      "price": 13.53,
+      "high": 14.0,
+      "low": 13.51,
+      "volume": 12103863
+    },
+    {
+      "date": "2026-04-24",
+      "price": 13.48,
+      "high": 13.57,
+      "low": 13.27,
+      "volume": 7864033
+    },
+    {
+      "date": "2026-04-28",
+      "price": 14.1,
+      "high": 14.35,
+      "low": 13.81,
+      "volume": 22104884
+    },
+    {
+      "date": "2026-04-30",
+      "price": 14.49,
+      "high": 14.53,
+      "low": 13.97,
+      "volume": 11018397
+    },
+    {
+      "date": "2026-05-05",
+      "price": 14.43,
+      "high": 14.59,
+      "low": 14.39,
+      "volume": 9183587
+    },
+    {
+      "date": "2026-05-07",
+      "price": 14.74,
+      "high": 14.95,
+      "low": 14.5,
+      "volume": 11810872
+    },
+    {
+      "date": "2026-05-11",
+      "price": 14.52,
+      "high": 14.55,
+      "low": 14.2,
+      "volume": 7985548
+    },
+    {
+      "date": "2026-05-13",
+      "price": 14.48,
+      "high": 14.52,
+      "low": 14.3,
+      "volume": 7225699
+    },
+    {
+      "date": "2026-05-18",
+      "price": 14.41,
+      "high": 14.52,
+      "low": 13.99,
+      "volume": 11254097
+    },
+    {
+      "date": "2026-05-20",
+      "price": 14.94,
+      "high": 15.12,
+      "low": 14.42,
+      "volume": 10377306
+    },
+    {
+      "date": "2026-05-22",
+      "price": 15.38,
+      "high": 15.55,
+      "low": 15.3,
+      "volume": 11279326
+    },
+    {
+      "date": "2026-05-27",
+      "price": 16.67,
+      "high": 16.68,
+      "low": 16.0,
+      "volume": 14916183
+    },
+    {
+      "date": "2026-05-29",
+      "price": 16.6,
+      "high": 16.98,
+      "low": 16.6,
+      "volume": 13268849
+    },
+    {
+      "date": "2026-06-02",
+      "price": 16.53,
+      "high": 16.96,
+      "low": 16.31,
+      "volume": 10363862
+    },
+    {
+      "date": "2026-06-04",
+      "price": 14.65,
+      "high": 15.08,
+      "low": 14.48,
+      "volume": 15383625
+    },
+    {
+      "date": "2026-06-08",
+      "price": 13.98,
+      "high": 14.47,
+      "low": 13.89,
+      "volume": 17252507
+    },
+    {
+      "date": "2026-06-10",
+      "price": 14.26,
+      "high": 14.49,
+      "low": 14.15,
+      "volume": 9628677
+    },
+    {
+      "date": "2026-06-12",
+      "price": 15.14,
+      "high": 15.36,
+      "low": 14.53,
+      "volume": 19496319
+    },
+    {
+      "date": "2026-06-16",
+      "price": 15.5,
+      "high": 16.0,
+      "low": 14.98,
+      "volume": 21423242
+    },
+    {
+      "date": "2026-06-18",
+      "price": 15.93,
+      "high": 16.05,
+      "low": 15.37,
+      "volume": 18085784
+    },
+    {
+      "date": "2026-06-22",
+      "price": 15.63,
+      "high": 16.0,
+      "low": 15.48,
+      "volume": 10282726
+    },
+    {
+      "date": "2026-06-24",
+      "price": 16.0,
+      "high": 16.01,
+      "low": 15.77,
+      "volume": 14874131
+    },
+    {
+      "date": "2026-06-26",
+      "price": 15.66,
+      "high": 15.85,
+      "low": 15.59,
+      "volume": 7422989
+    },
+    {
+      "date": "2026-06-30",
+      "price": 14.74,
+      "high": 14.98,
+      "low": 14.55,
+      "volume": 8996921
     },
     {
       "date": "2026-07-02",
-      "price": 8.86,
-      "high": 9.93,
-      "low": 8.86,
-      "volume": 578298
-    },
-    {
-      "date": "2026-07-03",
-      "price": 9.0,
-      "high": 9.0,
-      "low": 8.9,
-      "volume": 177413
+      "price": 14.9,
+      "high": 14.93,
+      "low": 14.48,
+      "volume": 5727789
     },
     {
       "date": "2026-07-06",
-      "price": 8.92,
-      "high": 8.97,
-      "low": 8.89,
-      "volume": 131574
-    },
-    {
-      "date": "2026-07-07",
-      "price": 8.9,
-      "high": 8.97,
-      "low": 8.85,
-      "volume": 124597
+      "price": 14.46,
+      "high": 14.5,
+      "low": 14.26,
+      "volume": 7747465
     },
     {
       "date": "2026-07-08",
-      "price": 8.61,
-      "high": 8.9,
-      "low": 8.61,
-      "volume": 78991
-    },
-    {
-      "date": "2026-07-09",
-      "price": 8.35,
-      "high": 8.9,
-      "low": 8.3,
-      "volume": 139149
+      "price": 13.66,
+      "high": 14.15,
+      "low": 13.56,
+      "volume": 16614806
     },
     {
       "date": "2026-07-10",
-      "price": 8.38,
-      "high": 8.6,
-      "low": 8.38,
-      "volume": 87149
-    },
-    {
-      "date": "2026-07-13",
-      "price": 8.25,
-      "high": 8.4,
-      "low": 8.19,
-      "volume": 115131
+      "price": 13.71,
+      "high": 13.98,
+      "low": 13.65,
+      "volume": 8593743
     },
     {
       "date": "2026-07-14",
-      "price": 8.15,
-      "high": 8.25,
-      "low": 8.15,
-      "volume": 111243
-    },
-    {
-      "date": "2026-07-15",
-      "price": 8.31,
-      "high": 8.94,
-      "low": 8.2,
-      "volume": 135196
+      "price": 13.1,
+      "high": 13.28,
+      "low": 12.8,
+      "volume": 9407187
     },
     {
       "date": "2026-07-16",
-      "price": 8.1,
-      "high": 8.3,
-      "low": 8.1,
-      "volume": 194440
-    },
-    {
-      "date": "2026-07-17",
-      "price": 8.24,
-      "high": 8.34,
-      "low": 8.1,
-      "volume": 72287
+      "price": 12.87,
+      "high": 12.94,
+      "low": 12.7,
+      "volume": 6274740
     },
     {
       "date": "2026-07-20",
-      "price": 8.44,
-      "high": 8.47,
-      "low": 8.24,
-      "volume": 70250
-    },
-    {
-      "date": "2026-07-21",
-      "price": 8.8,
-      "high": 8.8,
-      "low": 8.22,
-      "volume": 145970
+      "price": 12.85,
+      "high": 13.08,
+      "low": 12.58,
+      "volume": 5989969
     },
     {
       "date": "2026-07-22",
-      "price": 8.75,
-      "high": 8.8,
-      "low": 8.62,
-      "volume": 69929
-    },
-    {
-      "date": "2026-07-23",
-      "price": 8.9,
-      "high": 9.0,
-      "low": 8.75,
-      "volume": 78847
+      "price": 12.56,
+      "high": 12.68,
+      "low": 12.44,
+      "volume": 5585324
     },
     {
       "date": "2026-07-24",
-      "price": 8.92,
-      "high": 9.09,
-      "low": 8.9,
-      "volume": 63995
-    },
-    {
-      "date": "2026-07-27",
-      "price": 8.84,
-      "high": 9.09,
-      "low": 8.8,
-      "volume": 56249
+      "price": 12.61,
+      "high": 12.73,
+      "low": 12.43,
+      "volume": 6381187
     },
     {
       "date": "2026-07-28",
-      "price": 8.8,
-      "high": 9.0,
-      "low": 8.78,
-      "volume": 78222
-    },
-    {
-      "date": "2026-07-29",
-      "price": 8.7,
-      "high": 8.9,
-      "low": 8.7,
-      "volume": 98289
+      "price": 13.01,
+      "high": 13.14,
+      "low": 12.95,
+      "volume": 4074141
     },
     {
       "date": "2026-07-30",
-      "price": 7.8,
-      "high": 8.7,
-      "low": 7.4,
-      "volume": 1007612
-    },
-    {
-      "date": "2026-07-31",
-      "price": 8.1,
-      "high": 8.1,
-      "low": 7.7,
-      "volume": 138269
+      "price": 13.06,
+      "high": 13.19,
+      "low": 12.76,
+      "volume": 4549247
     },
     {
       "date": "2026-08-03",
-      "price": 7.6,
-      "high": 8.0,
-      "low": 7.35,
-      "volume": 57176
-    },
-    {
-      "date": "2026-08-04",
-      "price": 7.52,
-      "high": 7.9,
-      "low": 7.5,
-      "volume": 28711
+      "price": 13.31,
+      "high": 13.48,
+      "low": 13.12,
+      "volume": 7846924
     },
     {
       "date": "2026-08-05",
-      "price": 7.65,
-      "high": 7.9,
-      "low": 7.4,
-      "volume": 33971
-    },
-    {
-      "date": "2026-08-06",
-      "price": 7.77,
-      "high": 8.0,
-      "low": 7.56,
-      "volume": 31622
+      "price": 13.29,
+      "high": 13.48,
+      "low": 13.23,
+      "volume": 9340685
     },
     {
       "date": "2026-08-07",
-      "price": 7.93,
-      "high": 8.7,
-      "low": 7.77,
-      "volume": 60258
-    },
-    {
-      "date": "2026-08-10",
-      "price": 7.8,
-      "high": 8.4,
-      "low": 7.74,
-      "volume": 311418
+      "price": 13.43,
+      "high": 13.53,
+      "low": 13.29,
+      "volume": 4581641
     },
     {
       "date": "2026-08-11",
-      "price": 7.56,
-      "high": 8.16,
-      "low": 7.56,
-      "volume": 129686
-    },
-    {
-      "date": "2026-08-12",
-      "price": 7.62,
-      "high": 8.0,
-      "low": 7.58,
-      "volume": 121595
+      "price": 13.2,
+      "high": 13.34,
+      "low": 13.13,
+      "volume": 4222086
     },
     {
       "date": "2026-08-13",
-      "price": 7.61,
-      "high": 7.98,
-      "low": 7.54,
-      "volume": 29262
-    },
-    {
-      "date": "2026-08-14",
-      "price": 7.61,
-      "high": 7.7,
-      "low": 7.51,
-      "volume": 18157
+      "price": 13.31,
+      "high": 13.34,
+      "low": 13.11,
+      "volume": 3839046
     },
     {
       "date": "2026-08-17",
-      "price": 7.52,
-      "high": 7.6,
-      "low": 7.42,
-      "volume": 27081
-    },
-    {
-      "date": "2026-08-18",
-      "price": 7.66,
-      "high": 8.0,
-      "low": 7.66,
-      "volume": 70066
+      "price": 13.15,
+      "high": 13.35,
+      "low": 13.06,
+      "volume": 3823604
     },
     {
       "date": "2026-08-19",
-      "price": 7.88,
-      "high": 7.98,
-      "low": 7.64,
-      "volume": 40542
-    },
-    {
-      "date": "2026-08-20",
-      "price": 7.8,
-      "high": 7.86,
-      "low": 7.8,
-      "volume": 21821
+      "price": 12.88,
+      "high": 12.9,
+      "low": 12.73,
+      "volume": 3175699
     },
     {
       "date": "2026-08-21",
-      "price": 7.86,
-      "high": 8.0,
-      "low": 7.74,
-      "volume": 90913
-    },
-    {
-      "date": "2026-08-24",
-      "price": 7.94,
-      "high": 8.24,
-      "low": 7.88,
-      "volume": 63756
+      "price": 12.54,
+      "high": 12.6,
+      "low": 12.5,
+      "volume": 7578191
     },
     {
       "date": "2026-08-25",
-      "price": 7.74,
-      "high": 8.0,
-      "low": 7.74,
-      "volume": 69381
-    },
-    {
-      "date": "2026-08-26",
-      "price": 7.92,
-      "high": 8.18,
-      "low": 7.74,
-      "volume": 150339
+      "price": 13.14,
+      "high": 13.15,
+      "low": 12.94,
+      "volume": 6594135
     },
     {
       "date": "2026-08-27",
-      "price": 7.84,
-      "high": 8.2,
-      "low": 7.78,
-      "volume": 90961
-    },
-    {
-      "date": "2026-08-28",
-      "price": 7.66,
-      "high": 8.24,
-      "low": 7.54,
-      "volume": 89595
+      "price": 13.19,
+      "high": 13.43,
+      "low": 13.16,
+      "volume": 3656062
     },
     {
       "date": "2026-08-31",
-      "price": 7.78,
-      "high": 8.06,
-      "low": 7.62,
-      "volume": 187672
-    },
-    {
-      "date": "2026-09-01",
-      "price": 7.88,
-      "high": 8.5,
-      "low": 7.72,
-      "volume": 453579
+      "price": 12.97,
+      "high": 13.08,
+      "low": 12.96,
+      "volume": 5075755
     },
     {
       "date": "2026-09-02",
-      "price": 7.72,
-      "high": 8.16,
-      "low": 7.56,
-      "volume": 190637
-    },
-    {
-      "date": "2026-09-03",
-      "price": 7.92,
-      "high": 8.22,
-      "low": 7.56,
-      "volume": 356328
+      "price": 12.95,
+      "high": 12.98,
+      "low": 12.66,
+      "volume": 4554015
     },
     {
       "date": "2026-09-04",
-      "price": 8.2,
-      "high": 8.2,
-      "low": 7.92,
-      "volume": 150288
-    },
-    {
-      "date": "2026-09-07",
-      "price": 8.32,
-      "high": 8.62,
-      "low": 8.18,
-      "volume": 226943
+      "price": 12.91,
+      "high": 12.99,
+      "low": 12.68,
+      "volume": 3708419
     },
     {
       "date": "2026-09-08",
-      "price": 8.46,
-      "high": 8.7,
-      "low": 8.46,
-      "volume": 152411
-    },
-    {
-      "date": "2026-09-09",
-      "price": 8.5,
-      "high": 8.8,
-      "low": 8.44,
-      "volume": 111582
+      "price": 12.75,
+      "high": 12.91,
+      "low": 12.68,
+      "volume": 2142261
     },
     {
       "date": "2026-09-10",
-      "price": 8.36,
-      "high": 8.54,
-      "low": 8.36,
-      "volume": 38525
-    },
-    {
-      "date": "2026-09-11",
-      "price": 8.54,
-      "high": 9.16,
-      "low": 8.5,
-      "volume": 129274
+      "price": 12.4,
+      "high": 12.79,
+      "low": 12.38,
+      "volume": 7145867
     },
     {
       "date": "2026-09-14",
-      "price": 8.56,
-      "high": 8.9,
-      "low": 8.56,
-      "volume": 121255
-    },
-    {
-      "date": "2026-09-15",
-      "price": 8.34,
-      "high": 8.62,
-      "low": 8.34,
-      "volume": 111869
+      "price": 11.99,
+      "high": 12.36,
+      "low": 11.99,
+      "volume": 6864289
     },
     {
       "date": "2026-09-16",
-      "price": 8.3,
-      "high": 8.62,
-      "low": 8.12,
-      "volume": 166775
-    },
-    {
-      "date": "2026-09-17",
-      "price": 8.52,
-      "high": 8.96,
-      "low": 8.4,
-      "volume": 215965
+      "price": 11.95,
+      "high": 12.06,
+      "low": 11.9,
+      "volume": 3682515
     },
     {
       "date": "2026-09-18",
-      "price": 8.6,
-      "high": 8.68,
-      "low": 8.46,
-      "volume": 143825
-    },
-    {
-      "date": "2026-09-21",
-      "price": 8.44,
-      "high": 8.6,
-      "low": 8.3,
-      "volume": 80472
+      "price": 12.02,
+      "high": 12.33,
+      "low": 12.02,
+      "volume": 9567586
     },
     {
       "date": "2026-09-22",
-      "price": 8.08,
-      "high": 8.5,
-      "low": 8.0,
-      "volume": 289139
-    },
-    {
-      "date": "2026-09-23",
-      "price": 8.0,
-      "high": 8.56,
-      "low": 8.0,
-      "volume": 74380
+      "price": 12.76,
+      "high": 12.87,
+      "low": 12.13,
+      "volume": 9679397
     },
     {
       "date": "2026-09-24",
-      "price": 7.96,
-      "high": 8.44,
-      "low": 7.9,
-      "volume": 41804
-    },
-    {
-      "date": "2026-09-25",
-      "price": 7.86,
-      "high": 8.0,
-      "low": 7.84,
-      "volume": 22719
+      "price": 12.07,
+      "high": 12.27,
+      "low": 12.07,
+      "volume": 4255451
     },
     {
       "date": "2026-09-28",
-      "price": 7.7,
-      "high": 7.98,
-      "low": 7.7,
-      "volume": 28503
-    },
-    {
-      "date": "2026-09-29",
-      "price": 7.7,
-      "high": 7.98,
-      "low": 7.62,
-      "volume": 135037
+      "price": 12.23,
+      "high": 12.53,
+      "low": 12.15,
+      "volume": 3573355
     },
     {
       "date": "2026-09-30",
-      "price": 7.6,
-      "high": 7.8,
-      "low": 7.6,
-      "volume": 80810
-    },
-    {
-      "date": "2026-10-01",
-      "price": 7.56,
-      "high": 7.76,
-      "low": 7.48,
-      "volume": 80401
+      "price": 12.1,
+      "high": 12.46,
+      "low": 12.09,
+      "volume": 4450154
     },
     {
       "date": "2026-10-02",
-      "price": 7.64,
-      "high": 7.88,
-      "low": 7.62,
-      "volume": 110349
-    },
-    {
-      "date": "2026-10-05",
-      "price": 7.52,
-      "high": 7.6,
-      "low": 7.36,
-      "volume": 73654
+      "price": 12.18,
+      "high": 12.25,
+      "low": 12.08,
+      "volume": 3195209
     },
     {
       "date": "2026-10-06",
-      "price": 7.5,
-      "high": 7.6,
-      "low": 7.5,
-      "volume": 21022
-    },
-    {
-      "date": "2026-10-07",
-      "price": 7.54,
-      "high": 7.82,
-      "low": 7.44,
-      "volume": 33914
+      "price": 11.74,
+      "high": 11.81,
+      "low": 11.55,
+      "volume": 4876377
     },
     {
       "date": "2026-10-08",
-      "price": 7.62,
-      "high": 7.88,
-      "low": 7.62,
-      "volume": 69056
-    },
-    {
-      "date": "2026-10-09",
-      "price": 7.7,
-      "high": 7.8,
-      "low": 7.5,
-      "volume": 69344
+      "price": 11.19,
+      "high": 11.25,
+      "low": 11.03,
+      "volume": 6160445
     },
     {
       "date": "2026-10-12",
-      "price": 7.78,
-      "high": 7.86,
-      "low": 7.56,
-      "volume": 16038
-    },
-    {
-      "date": "2026-10-13",
-      "price": 7.8,
-      "high": 7.8,
-      "low": 7.66,
-      "volume": 17405
+      "price": 11.07,
+      "high": 11.2,
+      "low": 11.03,
+      "volume": 3115971
     },
     {
       "date": "2026-10-14",
-      "price": 7.42,
-      "high": 8.26,
-      "low": 7.42,
-      "volume": 67002
-    },
-    {
-      "date": "2026-10-15",
-      "price": 7.32,
-      "high": 7.74,
-      "low": 7.28,
-      "volume": 71395
+      "price": 10.9,
+      "high": 11.16,
+      "low": 10.9,
+      "volume": 7146442
     },
     {
       "date": "2026-10-16",
-      "price": 7.16,
-      "high": 7.44,
-      "low": 7.12,
-      "volume": 111647
-    },
-    {
-      "date": "2026-10-19",
-      "price": 7.14,
-      "high": 7.34,
-      "low": 7.06,
-      "volume": 126980
+      "price": 11.05,
+      "high": 11.1,
+      "low": 10.85,
+      "volume": 6931907
     },
     {
       "date": "2026-10-20",
-      "price": 7.04,
-      "high": 7.18,
-      "low": 7.02,
-      "volume": 41055
-    },
-    {
-      "date": "2026-10-21",
-      "price": 7.2,
-      "high": 7.2,
-      "low": 6.9,
-      "volume": 43643
+      "price": 11.15,
+      "high": 11.15,
+      "low": 10.78,
+      "volume": 7529572
     },
     {
       "date": "2026-10-22",
-      "price": 6.92,
-      "high": 7.14,
-      "low": 6.92,
-      "volume": 23232
-    },
-    {
-      "date": "2026-10-23",
-      "price": 6.9,
-      "high": 7.08,
-      "low": 6.9,
-      "volume": 50762
+      "price": 11.01,
+      "high": 11.14,
+      "low": 10.94,
+      "volume": 3944449
     },
     {
       "date": "2026-10-26",
-      "price": 7.04,
-      "high": 7.18,
-      "low": 6.88,
-      "volume": 25467
-    },
-    {
-      "date": "2026-10-27",
-      "price": 6.96,
-      "high": 6.98,
-      "low": 6.82,
-      "volume": 17304
+      "price": 11.06,
+      "high": 11.14,
+      "low": 10.89,
+      "volume": 5262364
     },
     {
       "date": "2026-10-28",
-      "price": 7.0,
-      "high": 7.18,
-      "low": 6.98,
-      "volume": 11696
-    },
-    {
-      "date": "2026-10-29",
-      "price": 7.18,
-      "high": 7.48,
-      "low": 7.08,
-      "volume": 57018
+      "price": 11.39,
+      "high": 11.66,
+      "low": 10.91,
+      "volume": 13458565
     },
     {
       "date": "2026-10-30",
-      "price": 6.92,
-      "high": 7.1,
-      "low": 6.92,
-      "volume": 38830
-    },
-    {
-      "date": "2026-11-02",
-      "price": 7.0,
-      "high": 7.0,
-      "low": 6.9,
-      "volume": 70473
+      "price": 11.26,
+      "high": 11.5,
+      "low": 11.26,
+      "volume": 4843542
     },
     {
       "date": "2026-11-03",
-      "price": 7.0,
-      "high": 7.14,
-      "low": 6.84,
-      "volume": 190735
-    },
-    {
-      "date": "2026-11-04",
-      "price": 7.0,
-      "high": 7.26,
-      "low": 6.94,
-      "volume": 146953
+      "price": 11.77,
+      "high": 12.03,
+      "low": 11.5,
+      "volume": 7229340
     },
     {
       "date": "2026-11-05",
-      "price": 7.0,
-      "high": 7.06,
-      "low": 6.9,
-      "volume": 124116
-    },
-    {
-      "date": "2026-11-06",
-      "price": 7.02,
-      "high": 7.02,
-      "low": 6.8,
-      "volume": 153438
+      "price": 12.49,
+      "high": 12.9,
+      "low": 12.49,
+      "volume": 11318651
     },
     {
       "date": "2026-11-09",
-      "price": 6.84,
-      "high": 7.02,
-      "low": 6.8,
-      "volume": 115216
-    },
-    {
-      "date": "2026-11-10",
-      "price": 7.0,
-      "high": 7.12,
-      "low": 6.9,
-      "volume": 43513
+      "price": 13.29,
+      "high": 13.33,
+      "low": 12.92,
+      "volume": 8136349
     },
     {
       "date": "2026-11-11",
-      "price": 6.9,
-      "high": 7.1,
-      "low": 6.9,
-      "volume": 10936
-    },
-    {
-      "date": "2026-11-12",
-      "price": 6.8,
-      "high": 7.06,
-      "low": 6.8,
-      "volume": 72150
+      "price": 13.6,
+      "high": 13.73,
+      "low": 13.45,
+      "volume": 7704614
     },
     {
       "date": "2026-11-13",
-      "price": 6.98,
-      "high": 6.98,
-      "low": 6.7,
-      "volume": 59134
-    },
-    {
-      "date": "2026-11-16",
-      "price": 6.78,
-      "high": 6.94,
-      "low": 6.76,
-      "volume": 8063
+      "price": 13.43,
+      "high": 13.48,
+      "low": 13.24,
+      "volume": 4876258
     },
     {
       "date": "2026-11-17",
-      "price": 6.66,
-      "high": 6.66,
-      "low": 6.24,
-      "volume": 5185
-    },
-    {
-      "date": "2026-11-18",
-      "price": 7.34,
-      "high": 7.34,
-      "low": 6.66,
-      "volume": 15748
+      "price": 13.34,
+      "high": 13.59,
+      "low": 13.27,
+      "volume": 3017256
     },
     {
       "date": "2026-11-19",
-      "price": 6.94,
-      "high": 7.0,
-      "low": 6.82,
-      "volume": 40237
-    },
-    {
-      "date": "2026-11-20",
-      "price": 6.2,
-      "high": 6.46,
-      "low": 6.0,
-      "volume": 122214
+      "price": 13.26,
+      "high": 13.37,
+      "low": 13.22,
+      "volume": 3907652
     },
     {
       "date": "2026-11-23",
-      "price": 6.3,
-      "high": 6.3,
-      "low": 6.0,
-      "volume": 60025
-    },
-    {
-      "date": "2026-11-24",
-      "price": 6.3,
-      "high": 6.32,
-      "low": 6.3,
-      "volume": 29521
+      "price": 13.4,
+      "high": 13.41,
+      "low": 13.02,
+      "volume": 4862404
     },
     {
       "date": "2026-11-25",
-      "price": 6.0,
-      "high": 6.4,
-      "low": 6.0,
-      "volume": 76000
-    },
-    {
-      "date": "2026-11-26",
-      "price": 6.3,
-      "high": 6.3,
-      "low": 6.08,
-      "volume": 58551
+      "price": 13.12,
+      "high": 13.35,
+      "low": 13.05,
+      "volume": 4514952
     },
     {
       "date": "2026-11-27",
-      "price": 6.38,
-      "high": 6.6,
-      "low": 6.24,
-      "volume": 4706
+      "price": 13.23,
+      "high": 13.35,
+      "low": 13.1,
+      "volume": 4768354
+    },
+    {
+      "date": "2026-12-01",
+      "price": 13.09,
+      "high": 13.33,
+      "low": 12.74,
+      "volume": 7320718
     }
   ],
-  "last_updated": "2026-11-30T07:49:42+00:00",
+  "last_updated": "2026-12-01T15:44:00+00:00",
   "difficulty_rating": "Middels",
   "hint_categories": [
     "Sektor",
+    "Antall ansatte",
     "Markedsverdi",
+    "P/E-tall",
     "Hovedkontor",
     "Aksjeutvikling",
     "Forretningsområde"
